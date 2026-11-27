@@ -1,0 +1,14 @@
+{
+  "format": "israa-channel/1",
+  "channel": "early",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "release_date": "2026-11-27",
+      "size": 1105745920,
+      "sha256": "13a1744ed27830c26f410767051f269932a996897b0fe9c803f9078eedd24bc8",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.0.0/israa-1.0.0.tar",
+      "notes": "- First ISRAA Release.\n"
+    }
+  ]
+}
