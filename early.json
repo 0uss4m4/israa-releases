@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.2.1",
+      "release_date": "2026-11-27",
+      "size": 1105971200,
+      "sha256": "58997d9bb47f02ae7a1d12d464cadf9af92324eca5aab7c13ac6a2b9000f4a09",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.2.1/israa-1.2.1.tar",
+      "notes": "- feat(release): new ISRAA root key after the first was lost (M1-F10, #169, D-161)\n- fix(release): refuse a missing root key before any passphrase prompt (M1-F10, #169)\n"
+    },
+    {
       "version": "1.2.0",
       "release_date": "2026-11-27",
       "size": 1105971200,
