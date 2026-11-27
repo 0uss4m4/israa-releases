@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.1.0",
+      "release_date": "2026-11-27",
+      "size": 1105776640,
+      "sha256": "23a5fc72ba6a532b71a4150c30343157ee57960c94f24e289a766cd626050479",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.1.0/israa-1.1.0.tar",
+      "notes": "- docs(readme): backup page checked, first hotel copy on the founder PC (#148, #149)\n- fix(pilot): weekly copy command survives Windows PowerShell quoting (#150)\n- feat(backups): backup health - nightly Backup by default, Off-server copy, Backups page and banner (#147, #148, #149, #150, #151, D-156)\n- docs(domain): M1-F11 split, Slice A backup health now (#147, D-156)\n- docs(readme): the hotel runs 1.0.1 after its first israa update (#72, D-155)\n- docs(readme): ISRAA 1.0.1 published on early; next the hotel's first israa update (#71, #72, D-155)\n"
+    },
+    {
       "version": "1.0.1",
       "release_date": "2026-11-27",
       "size": 1105745920,
