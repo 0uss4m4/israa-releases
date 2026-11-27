@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.2.0",
+      "release_date": "2026-11-27",
+      "size": 1105971200,
+      "sha256": "c7c4f7fd9ec783a7f1d9113651ca0b6fd1b54ace0d483a2f56568a95b7c4e395",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.2.0/israa-1.2.0.tar",
+      "notes": "- feat(updates): licence upload and licence banners (M1-F10, #168, D-160 (3), (5))\n- feat(updates): Install tonight at 03:00 after the Backup (M1-F10, #167, D-160 (4))\n- feat(updates): Install now from the Updates page (M1-F10, #166, D-160 (5), (6))\n- feat(updates): daily check and Release ready notification (M1-F10, #165, D-160 (6))\n- feat(updates): read-only Updates page (M1-F10, #164, D-160 (3), (5))\n- feat(release): stable Channel and Release promotion (M1-F10, #163, D-160 (7))\n- feat(release): ISRAA licence per Appliance id gates updates (M1-F10, #162, D-160)\n- docs(roadmap): M1-F10 Slice 2 tickets #162-#169 (D-160)\n- docs(decisions): D-160 scope M1-F10 Slice 2 and M1-F11 Slice B\n- docs(decisions): D-159 defer the M1-F9 demo; M1-F10 Slice 2 and F11 Slice B next\n- docs: D-157 Asset page and Live state, Slice 3 built (#152)\n- docs(decisions): D-158 Live state CAPA Re-check (#161)\n- fix(release): the appliance restarts by itself after a reboot\n- fix: module boundaries pass again (D-079)\n- feat(capa): Open a CAPA from an Alert (#161, D-157)\n- feat(inventory): Wazuh alerts in Alerts (#160, D-157)\n- feat(inventory): Wazuh indexer credential and CVEs per Asset (#159, D-157)\n- feat(inventory): Wazuh Facets: SCA, software, KBs, ports, hardware (#158, D-157)\n- feat(inventory): Interfaces and Firmware for network Assets (#157, D-157)\n- feat(inventory): Refresh now for one Asset's Live state (#156, D-157)\n- feat(inventory): Zabbix graphs on demand on the Asset page (#155, D-157)\n- feat(inventory): Live state store with Zabbix monitoring and problems (#154, D-157)\n- feat(inventory): Asset full page shell with class layouts (#153, D-157)\n- docs(readme): disk-space rule checked on the dev stack (#151)\n- docs(readme): hotel Backups page green with a recorded Off-server copy (#150)\n- docs(readme): the hotel runs 1.1.0 with the nightly Backup scheduled (#147, #151, D-156)\n"
+    },
+    {
       "version": "1.1.0",
       "release_date": "2026-11-27",
       "size": 1105776640,
