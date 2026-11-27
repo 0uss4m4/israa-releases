@@ -6,7 +6,7 @@ source code, never customer data.
 
 | | |
 |---|---|
-| **Latest on *early*** | [1.0.0](https://github.com/0uss4m4/israa-releases/releases/tag/v1.0.0), 2026-11-27 — see *Known issues* |
+| **Latest on *early*** | [1.0.1](https://github.com/0uss4m4/israa-releases/releases/tag/v1.0.1), 2026-11-27 |
 | **Channel index** | [`early.json`](early.json) — newest first, with size and SHA-256 of every bundle |
 | **ISRAA root key fingerprint** | `3daa:6cd5:2df2:3eac:5091:0d7e:6e7d:aa5f` |
 
@@ -74,6 +74,6 @@ A Release is never replaced: a fix always ships as a new version.
 
 ## Known issues
 
-- **1.0.0 — the published `install.sh` cannot run as downloaded** (Windows line endings, `bash\r`), and the
-  bundle's scripts lack their executable bit, so a fresh install stops. The signed bundle itself is fine. Wait for
-  **1.0.1**, which fixes both; an existing 1.0.0 appliance updates to it with `sudo israa update --latest`.
+- **1.0.0 — do not use for a new install.** Its published `install.sh` has Windows line endings (`bash\r`) and the
+  bundle's scripts lack their executable bit, so a fresh install stops. Fixed in **1.0.1**; an existing 1.0.0
+  appliance updates with `sudo israa update --latest`.
