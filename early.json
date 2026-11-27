@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.0.1",
+      "release_date": "2026-11-27",
+      "size": 1105745920,
+      "sha256": "21cf5168cf8ce13d18652478d0cc221374e0ec62f18916793608dcbc38f5d6b6",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.0.1/israa-1.0.1.tar",
+      "notes": "- docs(pilot): backups at a site with no share: local folder, weekly copy to the PC (#64, D-155)\n- docs(pilot): the hotel runs ISRAA 1.0.0; runbook §8 as the real move needed (#73, D-155)\n- fix(release): bundles packed on Windows install on Linux (#70, #71, D-155)\n- docs(release): ISRAA 1.0.0 published on early; release key lives in the Windows home (#70, #71, D-155)\n"
+    },
+    {
       "version": "1.0.0",
       "release_date": "2026-11-27",
       "size": 1105745920,
