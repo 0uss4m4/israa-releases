@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.2.2",
+      "release_date": "2026-11-28",
+      "size": 1105981440,
+      "sha256": "48bf89dbfdf16c882b1e9ce148c4894381ab85978d995a01483e82ce41663902",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.2.2/israa-1.2.2.tar",
+      "notes": "- docs(readme): #170 built-edge walk clean, 0 CSP reports (M1-F11)\n- docs(release): procedure 7 uses the section's real heading (M1-F11, #170)\n- docs(release): procedure 7 names a safe toast (M1-F11, #170)\n- docs(release): procedure 7 names where a PDF preview lives (M1-F11, #170)\n- docs(release): founder procedure 7, check the built edge for CSP reports (M1-F11, #170)\n- feat(security): SPA CSP in Report-Only with /api/csp-report (M1-F11, #170, D-162)\n"
+    },
+    {
       "version": "1.2.1",
       "release_date": "2026-11-27",
       "size": 1105971200,
