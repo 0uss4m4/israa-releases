@@ -97,7 +97,7 @@ Appliance id to the address below.
 ## Feedback
 
 Testing ISRAA? Every remark helps: what was unclear, what broke, what you would need.
-Write to **doctorhou0@gmail.com**.
+Write to **doctorhou0[@]gmail.com**.
 
 ---
 
