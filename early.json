@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.2.3",
+      "release_date": "2026-11-28",
+      "size": 1105981440,
+      "sha256": "6baf6c24c453b27db22530488e8b5c3af97d85c20cd893600d83f3945ca1720d",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.2.3/israa-1.2.3.tar",
+      "notes": "- 44 px touch targets on phones (#138 follow-up)\n- Top bar fits a 360 px phone (#138)\n- Hidden skip link no longer widens RTL pages on phones\n- Requirement drawer shows Control names in the UI language (M1-F8, #145)\n- Show \"checking the licence\" whenever a licence request waits (M1-F10, #168)\n- Translate the Run by labels in the install history (M1-F10)\n- Notes list only feat, fix and perf changes (M1-F10)\n- Tabs per source and live run progress\n"
+    },
+    {
       "version": "1.2.2",
       "release_date": "2026-11-28",
       "size": 1105981440,
