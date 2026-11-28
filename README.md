@@ -5,7 +5,7 @@ cannot be quietly changed, corrective actions with sign-off, and compliance with
 security reference (RNSI) and Law 18-07 on personal data. It runs on your own server, in Arabic, French and English,
 and never needs the internet to work.
 
-This repository holds the installable Releases only.
+**Pre-beta:** expect rough edges. This repository holds the installable Releases only.
 
 ## What you need
 
