@@ -26,33 +26,33 @@ votre propre serveur, en arabe, français et anglais, sans jamais avoir besoin d
   <img src="docs/checklists-phone-ar.png" alt="Checklist runs on a phone (Arabic)" width="200">
 </p>
 
-## Features
+## Features · Fonctionnalités · الميزات
 
-**Available now**
+**Available now · Disponible · متوفر الآن**
 
-- **Frameworks ready to use:** RNSI 2020, Law 18-07 on personal data and Presidential Decree 20-05, in Arabic,
-  French and English, with a Statement of applicability
-- **Compliance by domain:** an RNSI matrix per site and period, showing what each result rests on, exported to PDF
-  and Excel
-- **Daily checklists on a phone:** recurring runs that open and close by themselves, answered with photos and proof
-- **Corrective actions (CAPA):** a failed check becomes an action that closes only with proof and someone else's
-  sign-off
-- **Evidence vault:** every file fingerprinted (SHA-256) and re-checked on download; an audit log nobody can quietly
-  edit
-- **Audits:** run a framework audit, attach evidence to answers, get a compliance score
-- **Asset register:** filled read-only from Wazuh and Zabbix, every new asset approved by a person
-- **Personal data:** the register of processing activities synced from the ANPDP portal
-- **Accounts:** local or Active Directory sign-in, roles, authenticator app (TOTP)
-- **Operations:** signed offline updates from a web page, with a backup first and automatic rollback; nightly backups
+| English | Français | العربية |
+|---|---|---|
+| RNSI 2020, Law 18-07 and Decree 20-05 ready to use, with a Statement of applicability | RNSI 2020, loi 18-07 et décret 20-05 prêts à l'emploi, avec déclaration d'applicabilité | المرجع RNSI 2020 والقانون 18-07 والمرسوم 20-05 جاهزة، مع بيان قابلية التطبيق |
+| RNSI matrix per site and period, exported to PDF and Excel | Matrice RNSI par site et période, export PDF et Excel | مصفوفة RNSI حسب الموقع والفترة، مع التصدير إلى PDF وExcel |
+| Daily checklists on a phone, with photos and proof | Checklists quotidiennes sur téléphone, avec photos et preuves | قوائم تحقق يومية على الهاتف، بالصور والأدلة |
+| Corrective actions closed only with proof and another person's sign-off | Actions correctives clôturées uniquement avec preuve et validation par une autre personne | إجراءات تصحيحية لا تُغلق إلا بدليل ومصادقة شخص آخر |
+| Evidence vault (SHA-256) and an audit log nobody can quietly edit | Coffre de preuves (SHA-256) et journal d'audit infalsifiable | خزنة أدلة (SHA-256) وسجل تدقيق لا يمكن تعديله خفية |
+| Framework audits with a compliance score | Audits par référentiel avec score de conformité | تدقيقات حسب الإطار مع درجة امتثال |
+| Asset register filled from Wazuh and Zabbix, approved by a person | Inventaire des actifs alimenté par Wazuh et Zabbix, validé par une personne | سجل الأصول من Wazuh وZabbix، بمصادقة شخص |
+| Register of processing activities synced from the ANPDP portal | Registre des traitements synchronisé depuis le portail de l'ANPDP | سجل المعالجات مُزامَن من بوابة ANPDP |
+| Local or Active Directory sign-in, roles, authenticator app | Connexion locale ou Active Directory, rôles, application d'authentification | دخول محلي أو عبر Active Directory، أدوار، تطبيق مصادقة |
+| Signed offline updates with backup and automatic rollback; nightly backups | Mises à jour signées hors ligne avec sauvegarde et retour arrière automatique ; sauvegardes nocturnes | تحديثات موقّعة دون إنترنت مع نسخ احتياطي وتراجع تلقائي؛ نسخ احتياطي ليلي |
 
-**Coming next**
+**Coming next · Bientôt · قريبًا**
 
-- Asset page with live state from Zabbix and Wazuh (disk, problems, vulnerabilities)
-- Automated checks from connectors: a failed backup becomes a failed check by itself
-- Risk register aligned with ISO/IEC 27005, policies and committee minutes
-- Law 18-07 depth: data protection impact assessments, data subject requests, breach register, ANPDP filings
-- Business continuity: BIA, continuity and recovery plans, recovery tests
-- Supplier and third-party assessments
+| English | Français | العربية |
+|---|---|---|
+| Asset page with live state from Zabbix and Wazuh | Fiche actif avec état en direct depuis Zabbix et Wazuh | صفحة الأصل بحالته المباشرة من Zabbix وWazuh |
+| Automated checks: a failed backup becomes a failed check | Contrôles automatiques : une sauvegarde échouée devient un contrôle en échec | فحوص تلقائية: النسخ الاحتياطي الفاشل يصبح فحصًا فاشلًا |
+| Risk register aligned with ISO/IEC 27005 | Registre des risques aligné sur l'ISO/IEC 27005 | سجل المخاطر وفق ISO/IEC 27005 |
+| Law 18-07 depth: DPIA, data subject requests, breaches, ANPDP filings | Loi 18-07 approfondie : AIPD, demandes des personnes, violations, déclarations ANPDP | تعميق القانون 18-07: تقييم الأثر، طلبات الأشخاص، الانتهاكات، تصريحات ANPDP |
+| Business continuity: BIA, recovery plans and tests | Continuité d'activité : BIA, plans et tests de reprise | استمرارية النشاط: تحليل الأثر، خطط واختبارات الاستعادة |
+| Supplier and third-party assessments | Évaluation des fournisseurs et tiers | تقييم الموردين والأطراف الثالثة |
 
 **Pre-beta:** expect rough edges. This repository holds the installable Releases only.
 
