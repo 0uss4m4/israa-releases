@@ -1,79 +1,56 @@
-# ISRAA Releases
+# ISRAA
 
-Signed **Update bundles** of [ISRAA](https://github.com/0uss4m4/ISRAA), the on-premise compliance platform for
-Algerian organisations (ISRAA GRC + ISRAA IT). This repository holds only Releases and the Channel index — never
-source code, never customer data.
+ISRAA is an on-premise platform for IT and security teams: daily checklists answered from a phone, evidence that
+cannot be quietly changed, corrective actions with sign-off, and compliance with the Algerian national information
+security reference (RNSI) and Law 18-07 on personal data. It runs on your own server, in Arabic, French and English,
+and never needs the internet to work.
 
-| | |
-|---|---|
-| **Latest on *early*** | [1.0.1](https://github.com/0uss4m4/israa-releases/releases/tag/v1.0.1), 2026-11-27 |
-| **Channel index** | [`early.json`](early.json) — newest first, with size and SHA-256 of every bundle |
-| **ISRAA root key fingerprint** | `3daa:6cd5:2df2:3eac:5091:0d7e:6e7d:aa5f` |
+This repository holds the installable Releases only.
 
-## What a Release contains
+## What you need
 
-Each Release has two files:
+- A fresh **Ubuntu Server 24.04** virtual machine: 4 vCPU, 8 GB RAM, 100 GB disk, a fixed IP address
+- About 15 minutes
 
-- **`israa-X.Y.Z.tar`** — the Update bundle: every container image the appliance runs (nothing is pulled or built on
-  site, so it installs offline), the Compose file, the install, update and backup tooling, and the release notes.
-  Signed: a manifest lists the SHA-256 of every file, signed by a release key that is itself certified by the ISRAA
-  root key.
-- **`install.sh`** — the installer for a new appliance. It carries its own copy of the verifier and of the root
-  public key, so it never trusts the bundle it checks.
+## Install
 
-## Install a new appliance (~15 minutes)
-
-On a fresh **Ubuntu Server 24.04** VM (4 vCPU, 8 GB RAM, 100 GB disk, fixed IP), ideally with a backup share already
-mounted:
+Take the newest Release from the [Releases page](https://github.com/0uss4m4/israa-releases/releases) and replace
+`X.Y.Z` with its version:
 
 ```sh
-mkdir -p ~/release && cd ~/release
+mkdir -p ~/israa && cd ~/israa
 curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/israa-X.Y.Z.tar
 curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
 
-1. It verifies the bundle offline and prints the **root key fingerprint** and the **bundle SHA-256**. Compare them
-   with the fingerprint above and the SHA-256 in [`early.json`](early.json). **Stop (Ctrl-C) if either differs.**
-2. It asks the DNS name, an IP for phones, the Channel and the backup share, then asks you to confirm.
-3. It installs Docker Engine if missing, puts ISRAA in `/opt/israa`, loads the images from the bundle, writes new
-   random secrets, starts ISRAA, schedules the 02:00 backup and adds the `israa` command.
-4. It prints the address, the phone certificate links and a one-time setup token for the first Admin.
+1. The installer checks the Release's signature and prints the **ISRAA root key fingerprint**. It must be
+   `5c29:5c23:77e1:55d1:5dfd:6623:8ca5:6365`. If it differs, stop (Ctrl-C).
+2. It asks for a DNS name, an IP address for phones and a backup folder, then asks you to confirm.
+3. It sets everything up and prints the address and a one-time **setup token**.
+4. Open the address in a browser, enter the token and create the first Admin account.
 
-Nothing on the host changes until the bundle verified and your answers were checked. Offline site: copy both files
-in by USB and run the same command.
+No internet at the site? Copy both files in by USB and run the same command.
 
-## Update an appliance
+## Update
 
 ```sh
-sudo israa update --latest          # online: newest Release on the appliance's Channel
-sudo israa update israa-X.Y.Z.tar   # offline: a bundle copied in
+sudo israa update --latest
 ```
 
-Every update verifies the bundle, takes a backup first, applies it, runs a health check and **rolls back
-automatically** if ISRAA does not come back healthy. It refuses to run without a backup target.
+ISRAA takes a backup first and rolls back by itself if the update fails. `sudo israa status` shows the version and
+this server's **Appliance id**.
 
-## Verify a bundle by hand
+ISRAA keeps working without a licence; a licence is only needed to receive updates. To get one, send your
+Appliance id to the address below.
 
-```sh
-tar -xOf israa-X.Y.Z.tar infrastructure/release/israa_release.py > israa_release.py
-python3 israa_release.py verify israa-X.Y.Z.tar --root israa-root.pub
-# OK: ISRAA X.Y.Z (early, released …), N files, release key … valid until …
-```
+## Feedback
 
-Use an `israa-root.pub` you already trust (from an installed appliance, `/opt/israa/infrastructure/release/`), not
-one taken from the same download.
+Testing ISRAA? Every remark helps: what was unclear, what broke, what you would need.
+Write to **doctorhou0@gmail.com**.
 
-## Channels
+---
 
-- ***early*** — every Release, first. Pilot sites.
-- ***stable*** — a Release promoted once it has run cleanly on *early* (not opened yet).
-
-A Release is never replaced: a fix always ships as a new version.
-
-## Known issues
-
-- **1.0.0 — do not use for a new install.** Its published `install.sh` has Windows line endings (`bash\r`) and the
-  bundle's scripts lack their executable bit, so a fresh install stops. Fixed in **1.0.1**; an existing 1.0.0
-  appliance updates with `sudo israa update --latest`.
+© ISRAA. All rights reserved. Releases are provided free of charge for testing only, without warranty; they may not
+be redistributed or resold.
