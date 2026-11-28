@@ -20,6 +20,40 @@ votre propre serveur, en arabe, français et anglais, sans jamais avoir besoin d
 
 </div>
 
+<p align="center">
+  <img src="docs/rnsi-matrix-fr.png" alt="RNSI compliance matrix (French)" width="640">
+  &nbsp;
+  <img src="docs/checklists-phone-ar.png" alt="Checklist runs on a phone (Arabic)" width="200">
+</p>
+
+## Features
+
+**Available now**
+
+- **Frameworks ready to use:** RNSI 2020, Law 18-07 on personal data and Presidential Decree 20-05, in Arabic,
+  French and English, with a Statement of applicability
+- **Compliance by domain:** an RNSI matrix per site and period, showing what each result rests on, exported to PDF
+  and Excel
+- **Daily checklists on a phone:** recurring runs that open and close by themselves, answered with photos and proof
+- **Corrective actions (CAPA):** a failed check becomes an action that closes only with proof and someone else's
+  sign-off
+- **Evidence vault:** every file fingerprinted (SHA-256) and re-checked on download; an audit log nobody can quietly
+  edit
+- **Audits:** run a framework audit, attach evidence to answers, get a compliance score
+- **Asset register:** filled read-only from Wazuh and Zabbix, every new asset approved by a person
+- **Personal data:** the register of processing activities synced from the ANPDP portal
+- **Accounts:** local or Active Directory sign-in, roles, authenticator app (TOTP)
+- **Operations:** signed offline updates from a web page, with a backup first and automatic rollback; nightly backups
+
+**Coming next**
+
+- Asset page with live state from Zabbix and Wazuh (disk, problems, vulnerabilities)
+- Automated checks from connectors: a failed backup becomes a failed check by itself
+- Risk register aligned with ISO/IEC 27005, policies and committee minutes
+- Law 18-07 depth: data protection impact assessments, data subject requests, breach register, ANPDP filings
+- Business continuity: BIA, continuity and recovery plans, recovery tests
+- Supplier and third-party assessments
+
 **Pre-beta:** expect rough edges. This repository holds the installable Releases only.
 
 ## What you need
