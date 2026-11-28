@@ -9,14 +9,6 @@
       "sha256": "1b0d0e01a4425790e5a49d98c9d49b17fc85aa5ba45b8628daf9467deafb8ccd",
       "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.2.5/israa-1.2.5.tar",
       "notes": "- Compile the Release backend to .so with Nuitka (D-164)\n"
-    },
-    {
-      "version": "1.2.4",
-      "release_date": "2026-11-28",
-      "size": 1105971200,
-      "sha256": "7923c8c907903542eefad8a1bc014f2ca1c89273cb9672afb09495dc872e29d5",
-      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.2.4/israa-1.2.4.tar",
-      "notes": "- Keep local secrets and tests out of Release images\n"
     }
   ]
 }
