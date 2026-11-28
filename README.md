@@ -1,9 +1,24 @@
-# ISRAA
+# ISRAA — Information Security, Risk & Audit | Algeria
 
-ISRAA is an on-premise platform for IT and security teams: daily checklists answered from a phone, evidence that
-cannot be quietly changed, corrective actions with sign-off, and compliance with the Algerian national information
-security reference (RNSI) and Law 18-07 on personal data. It runs on your own server, in Arabic, French and English,
-and never needs the internet to work.
+**English** — ISRAA is an on-premise platform for IT and security teams in Algeria. It ships with the national
+information security reference (**RNSI**) and **Law 18-07** on personal data protection, ready to use: daily
+checklists answered from a phone, evidence that cannot be quietly changed, corrective actions with sign-off, audits
+and compliance reports. It runs on your own server, in Arabic, French and English, and never needs the internet.
+
+**Français** — ISRAA est une plateforme installée chez vous pour les équipes informatique et sécurité en Algérie.
+Elle est livrée avec le référentiel national de sécurité de l'information (**RNSI**) et la **loi 18-07** relative à
+la protection des données à caractère personnel, prêts à l'emploi : checklists quotidiennes depuis un téléphone,
+preuves infalsifiables, actions correctives avec validation, audits et rapports de conformité. Elle fonctionne sur
+votre propre serveur, en arabe, français et anglais, sans jamais avoir besoin d'Internet.
+
+<div dir="rtl">
+
+**العربية** — إسراء منصة تُثبَّت على خوادمكم، موجّهة لفرق المعلوماتية والأمن في الجزائر. تأتي جاهزة مع المرجع
+الوطني لأمن المعلومات (**RNSI**) و**القانون 18-07** المتعلق بحماية المعطيات ذات الطابع الشخصي: قوائم تحقق يومية من
+الهاتف، أدلة لا يمكن تعديلها خفية، إجراءات تصحيحية مع المصادقة، تدقيقات وتقارير امتثال. تعمل على خادمكم الخاص،
+بالعربية والفرنسية والإنجليزية، ودون الحاجة إلى الإنترنت.
+
+</div>
 
 **Pre-beta:** expect rough edges. This repository holds the installable Releases only.
 
