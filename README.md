@@ -26,6 +26,41 @@ votre propre serveur, en arabe, français et anglais, sans jamais avoir besoin d
   <img src="docs/checklists-phone-ar.png" alt="Checklist runs on a phone (Arabic)" width="200">
 </p>
 
+## Inside RNSI 2020 · Dans le RNSI 2020 · داخل المرجع RNSI 2020
+
+**English** — The full RNSI 2020 framework (edition L06, final version, MPT/EADN) is browsable requirement by
+requirement: **510 requirements in 22 domains**, each with its official number, its source section and page,
+guidance, and its equivalents in ISO/IEC 27001. Coverage, applicability and linked controls are tracked per
+requirement, and every import is checked against the official text (duplicate numbers, SHA-256 of the bundle).
+
+**Français** — Le référentiel RNSI 2020 complet (édition L06, version finale, MPT/EADN) se parcourt exigence par
+exigence : **510 exigences réparties en 22 domaines**, chacune avec son numéro officiel, sa section et sa page
+d'origine, ses recommandations et ses équivalents ISO/IEC 27001. Couverture, applicabilité et contrôles liés sont
+suivis par exigence, et chaque import est vérifié contre le texte officiel (numéros en double, SHA-256 du lot).
+
+<div dir="rtl">
+
+**العربية** — المرجع RNSI 2020 كاملًا (إصدار L06، النسخة النهائية، وزارة البريد والاتصالات/EADN) قابل للتصفح
+متطلبًا بمتطلب: **510 متطلبات موزّعة على 22 مجالًا**، لكل منها رقمها الرسمي وقسمها وصفحتها في النص الرسمي،
+وإرشاداتها ومكافئاتها في ISO/IEC 27001. تُتابَع التغطية وقابلية التطبيق والضوابط المرتبطة لكل متطلب، ويُتحقّق من
+كل استيراد مقابل النص الرسمي (الأرقام المكررة، وبصمة SHA-256 للحزمة).
+
+</div>
+
+<p align="center">
+  <img src="docs/rnsi-2020-frameworks-ar.gif" alt="Browsing the RNSI 2020 framework in ISRAA (Arabic)" width="760">
+</p>
+
+<p align="center">
+  <img src="docs/rnsi-2020-overview-ar.png" alt="RNSI 2020 overview, coverage and import verification report (Arabic)" width="560">
+</p>
+
+<p align="center">
+  <img src="docs/rnsi-2020-requirements-ar.png" alt="RNSI 2020 requirements grouped by domain (Arabic)" width="420">
+  &nbsp;
+  <img src="docs/rnsi-2020-requirement-detail-ar.png" alt="Requirement detail with guidance and control mapping (Arabic)" width="420">
+</p>
+
 ## Features · Fonctionnalités · الميزات
 
 **Available now · Disponible · متوفر الآن**
