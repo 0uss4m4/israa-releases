@@ -61,6 +61,38 @@ suivis par exigence, et chaque import est vérifié contre le texte officiel (nu
   <img src="docs/rnsi-2020-requirement-detail-ar.png" alt="Requirement detail with guidance and control mapping (Arabic)" width="420">
 </p>
 
+## Law 18-07 register, synced with the ANPDP portal · Registre 18-07 synchronisé avec l'ANPDP · سجل 18-07 مُزامَن مع بوابة السلطة الوطنية
+
+**English** — ISRAA signs in to the ANPDP portal on your behalf, reads your declarations (*traitements*,
+*déclarations*, *autorisations*, sub-processors) and reconciles them with the register: new, modified and
+no-longer-listed entries. Portal credentials are used for that single sync and are never stored. A second sync
+against an unchanged portal changes nothing — no duplicates — and the owner you assigned is never overwritten.
+
+**Français** — ISRAA se connecte au portail de l'ANPDP en votre nom, lit vos déclarations (*traitements*,
+*déclarations*, *autorisations*, sous-traitants) et les rapproche du registre : entrées nouvelles, modifiées ou
+disparues du portail. Les identifiants du portail servent à cette seule synchronisation et ne sont jamais
+conservés. Une deuxième synchronisation sur un portail inchangé ne change rien — aucun doublon — et le responsable
+que vous avez désigné n'est jamais écrasé.
+
+<div dir="rtl">
+
+**العربية** — يسجّل ISRAA الدخول إلى بوابة السلطة الوطنية نيابة عنكم، ويقرأ تصريحاتكم (المعالجات، التصريحات،
+التراخيص، المعالجون من الباطن) ويطابقها مع السجل: مدخلات جديدة أو معدّلة أو لم تعد على البوابة. تُستعمل بيانات
+الدخول لهذه المزامنة وحدها ولا تُحفظ أبدًا. والمزامنة الثانية على بوابة لم تتغيّر لا تغيّر شيئًا: لا تكرار، ولا
+يُستبدل المسؤول الذي عيّنتموه.
+
+</div>
+
+<p align="center">
+  <img src="docs/anpdp-sync-result-ar.png" alt="ANPDP sync result: 41 processing activities, 1 declaration in progress, 4 authorisations, 2 sub-processors; 0 new, 0 modified, 0 removed" width="520">
+</p>
+
+<p align="center">
+  <img src="docs/anpdp-sync-register-ar.png" alt="Register of processing activities after a re-sync: 46 rows, 0 new, 0 modified, 0 removed" width="820">
+</p>
+
+*Screenshots: ANPDP registration numbers and processing names masked.*
+
 ## Features · Fonctionnalités · الميزات
 
 **Available now · Disponible · متوفر الآن**
