@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.2.6",
+      "release_date": "2026-12-03",
+      "size": 1260349440,
+      "sha256": "2a7af12226b4286420c45aea920d1ce76e0fe631e6a385c7286df1a0a4da5d90",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.2.6/israa-1.2.6.tar",
+      "notes": "- Skip old domain computers, Seen by Active Directory (#186, D-169)\n- Domain computers into the Review queue and Assets (#185, D-169)\n- Set up and test the Active Directory Connector (#184, D-169)\n"
+    },
+    {
       "version": "1.3.0",
       "release_date": "2026-12-02",
       "size": 1257605120,
