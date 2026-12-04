@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.3.1",
+      "release_date": "2026-12-03",
+      "size": 1261649920,
+      "sha256": "881860e648d692af8e01e1816810fdc7ba35d6fd3c797621c12e03e3acb791bf",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.3.1/israa-1.3.1.tar",
+      "notes": "- Maintenance: documentation and internal changes only.\n"
+    },
+    {
       "version": "1.2.6",
       "release_date": "2026-12-03",
       "size": 1260349440,
