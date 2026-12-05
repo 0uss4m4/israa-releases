@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.3.2",
+      "release_date": "2026-12-05",
+      "size": 1272535040,
+      "sha256": "f247f239eb20517267530bf61a799a3130cdb318b73132bcab21d35596cdfa29",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.3.2/israa-1.3.2.tar",
+      "notes": "- Import Software licences by CSV (#233, D-180)\n- Read-only without a valid ISRAA licence (D-181, OQ-40)\n- Software licence renewal reminders and My work (#232, D-180)\n- Evidence on a Software licence and the Application page list (#231, D-180)\n- Software licences register, page, form and Cancel (#230, D-180)\n- Load existing Access grants by CSV (#218, D-177)\n- The daily Check \"Access without a signed form\" (#220, D-177)\n- One signed form's scan covers several Access grants (#219, D-177)\n- Directory and mailbox grants known from AD runs (#217, D-177)\n- Record and revoke an Access grant by hand (#216, D-177)\n- Access levels on an Application (#221, D-177)\n- Fail runs a killed worker left Running\n"
+    },
+    {
       "version": "1.3.1",
       "release_date": "2026-12-03",
       "size": 1261649920,
