@@ -21,7 +21,7 @@ server, in Arabic, French and English, and never needs the internet.
 ### What's new in 1.3
 
 - **Assets:** relationships, racks, ports and cables traced through patch panels; a printed rack map with a QR code;
-  ports proposed from Zabbix and Wazuh and accepted in bulk.
+  ports proposed by connectors and accepted in bulk.
 - **Cables found for you (1.3.3):** cable suggestions read from switch LLDP and MAC tables and the firewall ARP
   table, through patch panels; unknown devices listed for review; every asset has an owner, a criticality and its
   UPS or PDU.
@@ -40,16 +40,30 @@ server, in Arabic, French and English, and never needs the internet.
 - Corrective actions closed only with proof and another person's sign-off
 - Evidence vault (SHA-256) and an audit log nobody can quietly edit
 - Framework audits with a compliance score
-- Asset register from Wazuh and Zabbix, with racks, ports and cables
+- Asset register filled by connectors, with racks, ports and cables
 - Access grants and software licences registers
-- Register of processing activities synced from the ANPDP portal (credentials never stored)
-- Local or Active Directory sign-in, roles, authenticator app
+- Register of processing activities synced from the ANPDP portal connector (credentials never stored)
+- Local or directory sign-in, roles, authenticator app
 - Signed offline updates with backup and automatic rollback; nightly backups
 
 **Coming next:** automated checks · risk register (ISO/IEC 27005) · Law 18-07 depth (DPIA, data subject requests,
 breaches) · business continuity · supplier assessments.
 
 **Pre-beta:** expect rough edges. This repository holds the installable Releases only.
+
+### Connectors
+
+Connectors read from the tools you already run, through their APIs: no network scanning. What they read is
+proposed, and a person accepts it.
+
+| Connector | What it brings into ISRAA |
+|---|---|
+| Wazuh | PCs and servers, their software and network interfaces |
+| Zabbix | Network devices, ports, cables (LLDP, MAC and ARP tables), firewall health |
+| Active Directory | Sign-in, users, directory and mailbox access |
+| ANPDP portal | Your Law 18-07 declarations, into the register of processing activities |
+
+More connectors are coming.
 
 ### Install (about 15 minutes)
 
@@ -102,7 +116,7 @@ anglais, sans jamais avoir besoin d'Internet.
 ### Nouveautés de la 1.3
 
 - **Actifs :** relations, baies, ports et câbles suivis à travers les panneaux de brassage ; plan de baie imprimé
-  avec QR code ; ports proposés depuis Zabbix et Wazuh et acceptés en masse.
+  avec QR code ; ports proposés par les connecteurs et acceptés en masse.
 - **Câbles trouvés pour vous (1.3.3) :** suggestions de câbles lues dans les tables LLDP et MAC des commutateurs
   et la table ARP du pare-feu, à travers les panneaux de brassage ; appareils inconnus listés pour revue ; chaque
   actif a un responsable, une criticité et son onduleur ou PDU.
@@ -121,16 +135,30 @@ anglais, sans jamais avoir besoin d'Internet.
 - Actions correctives clôturées uniquement avec preuve et validation par une autre personne
 - Coffre de preuves (SHA-256) et journal d'audit infalsifiable
 - Audits par référentiel avec score de conformité
-- Inventaire des actifs depuis Wazuh et Zabbix, avec baies, ports et câbles
+- Inventaire des actifs alimenté par les connecteurs, avec baies, ports et câbles
 - Registres des droits d'accès et des licences logicielles
-- Registre des traitements synchronisé depuis le portail de l'ANPDP (identifiants jamais conservés)
-- Connexion locale ou Active Directory, rôles, application d'authentification
+- Registre des traitements synchronisé par le connecteur du portail de l'ANPDP (identifiants jamais conservés)
+- Connexion locale ou par annuaire, rôles, application d'authentification
 - Mises à jour signées hors ligne avec sauvegarde et retour arrière automatique ; sauvegardes nocturnes
 
 **Bientôt :** contrôles automatiques · registre des risques (ISO/IEC 27005) · loi 18-07 approfondie (AIPD, demandes
 des personnes, violations) · continuité d'activité · évaluation des fournisseurs.
 
 **Pré-bêta :** quelques imperfections sont possibles. Ce dépôt contient uniquement les versions installables.
+
+### Connecteurs
+
+Les connecteurs lisent les outils que vous utilisez déjà, par leurs API : aucun scan du réseau. Ce qu'ils lisent
+est proposé, et une personne l'accepte.
+
+| Connecteur | Ce qu'il apporte à ISRAA |
+|---|---|
+| Wazuh | PC et serveurs, leurs logiciels et interfaces réseau |
+| Zabbix | Équipements réseau, ports, câbles (tables LLDP, MAC et ARP), état du pare-feu |
+| Active Directory | Connexion, utilisateurs, accès à l'annuaire et aux boîtes mail |
+| Portail de l'ANPDP | Vos déclarations loi 18-07, dans le registre des traitements |
+
+D'autres connecteurs arrivent.
 
 ### Installer (environ 15 minutes)
 
@@ -187,7 +215,7 @@ Chaque remarque compte : ce qui n'était pas clair, ce qui a cassé, ce dont vou
 ### الجديد في الإصدار 1.3
 
 - **الأصول:** العلاقات والخزائن والمنافذ والكوابل متتبَّعة عبر لوحات التوصيل؛ مخطط خزانة مطبوع برمز QR؛ منافذ
-  مقترحة من Zabbix وWazuh تُقبل دفعة واحدة.
+  تقترحها الموصّلات وتُقبل دفعة واحدة.
 - **الكوابل تُكتشف لكم (1.3.3):** اقتراحات كوابل مقروءة من جداول LLDP وMAC في المبدّلات وجدول ARP في الجدار
   الناري، عبر لوحات التوصيل؛ الأجهزة المجهولة معروضة للمراجعة؛ لكل أصل مسؤول ودرجة أهمية ومصدر طاقته (UPS أو PDU).
 - **صلاحيات الوصول:** من يملك الوصول إلى أي تطبيق، مدعومًا باستمارة موقّعة؛ فحص يومي يُظهر الوصول دون استمارة موقّعة.
@@ -204,16 +232,30 @@ Chaque remarque compte : ce qui n'était pas clair, ce qui a cassé, ce dont vou
 - إجراءات تصحيحية لا تُغلق إلا بدليل ومصادقة شخص آخر
 - خزنة أدلة (SHA-256) وسجل تدقيق لا يمكن تعديله خفية
 - تدقيقات حسب الإطار مع درجة امتثال
-- سجل الأصول من Wazuh وZabbix، مع الخزائن والمنافذ والكوابل
+- سجل الأصول تملؤه الموصّلات، مع الخزائن والمنافذ والكوابل
 - سجلا صلاحيات الوصول وتراخيص البرمجيات
-- سجل المعالجات مُزامَن من بوابة السلطة الوطنية ANPDP (بيانات الدخول لا تُحفظ أبدًا)
-- دخول محلي أو عبر Active Directory، أدوار، تطبيق مصادقة
+- سجل المعالجات مُزامَن عبر موصّل بوابة السلطة الوطنية ANPDP (بيانات الدخول لا تُحفظ أبدًا)
+- دخول محلي أو عبر الدليل، أدوار، تطبيق مصادقة
 - تحديثات موقّعة دون إنترنت مع نسخ احتياطي وتراجع تلقائي؛ نسخ احتياطي ليلي
 
 **قريبًا:** فحوص تلقائية · سجل المخاطر (ISO/IEC 27005) · تعميق القانون 18-07 (تقييم الأثر، طلبات الأشخاص،
 الانتهاكات) · استمرارية النشاط · تقييم الموردين.
 
 **ما قبل النسخة التجريبية:** قد تصادفون بعض النقائص. يحتوي هذا المستودع على الإصدارات القابلة للتثبيت فقط.
+
+### الموصّلات
+
+تقرأ الموصّلات من الأدوات التي تستعملونها أصلًا، عبر واجهاتها البرمجية: دون أي مسح للشبكة. ما تقرؤه يُقترح، ويقبله
+شخص.
+
+| الموصّل | ما يجلبه إلى إسراء |
+|---|---|
+| Wazuh | الحواسيب والخوادم، برمجياتها وواجهاتها الشبكية |
+| Zabbix | أجهزة الشبكة والمنافذ والكوابل (جداول LLDP وMAC وARP)، وحالة الجدار الناري |
+| Active Directory | تسجيل الدخول، المستخدمون، الوصول إلى الدليل وصناديق البريد |
+| بوابة السلطة الوطنية ANPDP | تصريحاتكم وفق القانون 18-07، في سجل المعالجات |
+
+موصّلات أخرى قادمة.
 
 ### التثبيت (حوالي 15 دقيقة)
 
