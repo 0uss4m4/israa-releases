@@ -1,24 +1,8 @@
 # ISRAA — Information Security, Risk & Audit | Algeria
 
-**English** — ISRAA is an on-premise platform for IT and security teams in Algeria. It ships with the national
-information security reference (**RNSI**) and **Law 18-07** on personal data protection, ready to use: daily
-checklists answered from a phone, evidence that cannot be quietly changed, corrective actions with sign-off, audits
-and compliance reports. It runs on your own server, in Arabic, French and English, and never needs the internet.
+**[English](#english) · [Français](#français) · [العربية](#العربية)**
 
-**Français** — ISRAA est une plateforme installée chez vous pour les équipes informatique et sécurité en Algérie.
-Elle est livrée avec le référentiel national de sécurité de l'information (**RNSI**) et la **loi 18-07** relative à
-la protection des données à caractère personnel, prêts à l'emploi : checklists quotidiennes depuis un téléphone,
-preuves infalsifiables, actions correctives avec validation, audits et rapports de conformité. Elle fonctionne sur
-votre propre serveur, en arabe, français et anglais, sans jamais avoir besoin d'Internet.
-
-<div dir="rtl">
-
-**العربية** — إسراء منصة تُثبَّت على خوادمكم، موجّهة لفرق المعلوماتية والأمن في الجزائر. تأتي جاهزة مع المرجع
-الوطني لأمن المعلومات (**RNSI**) و**القانون 18-07** المتعلق بحماية المعطيات ذات الطابع الشخصي: قوائم تحقق يومية من
-الهاتف، أدلة لا يمكن تعديلها خفية، إجراءات تصحيحية مع المصادقة، تدقيقات وتقارير امتثال. تعمل على خادمكم الخاص،
-بالعربية والفرنسية والإنجليزية، ودون الحاجة إلى الإنترنت.
-
-</div>
+Latest Release: **1.3.2** (early) · [All Releases](https://github.com/0uss4m4/israa-releases/releases)
 
 <p align="center">
   <img src="docs/rnsi-matrix-fr.png" alt="RNSI compliance matrix (French)" width="640">
@@ -26,26 +10,258 @@ votre propre serveur, en arabe, français et anglais, sans jamais avoir besoin d
   <img src="docs/checklists-phone-ar.png" alt="Checklist runs on a phone (Arabic)" width="200">
 </p>
 
-## Inside RNSI 2020 · Dans le RNSI 2020 · داخل المرجع RNSI 2020
+---
 
-**English** — The full RNSI 2020 framework (edition L06, final version, MPT/EADN) is browsable requirement by
-requirement: **510 requirements in 22 domains**, each with its official number, its source section and page,
-guidance, and its equivalents in ISO/IEC 27001. Coverage, applicability and linked controls are tracked per
-requirement, and every import is checked against the official text (duplicate numbers, SHA-256 of the bundle).
+## English
 
-**Français** — Le référentiel RNSI 2020 complet (édition L06, version finale, MPT/EADN) se parcourt exigence par
-exigence : **510 exigences réparties en 22 domaines**, chacune avec son numéro officiel, sa section et sa page
-d'origine, ses recommandations et ses équivalents ISO/IEC 27001. Couverture, applicabilité et contrôles liés sont
-suivis par exigence, et chaque import est vérifié contre le texte officiel (numéros en double, SHA-256 du lot).
+ISRAA is an on-premise platform for IT and security teams in Algeria. It ships with the national information
+security reference (**RNSI**) and **Law 18-07** on personal data protection, ready to use. It runs on your own
+server, in Arabic, French and English, and never needs the internet.
+
+### What's new in 1.3
+
+- **Assets:** relationships, racks, ports and cables traced through patch panels; a printed rack map with a QR code;
+  ports proposed from Zabbix and Wazuh and accepted in bulk.
+- **Access grants:** who has access to which application, backed by a signed form; a daily check lists access
+  with no signed form.
+- **Software licences:** a register with renewal reminders, evidence and CSV import.
+- **ISRAA licence:** without a valid licence ISRAA becomes read-only (see [Licence](#licence)).
+
+### Features
+
+**Available now**
+
+- RNSI 2020 (510 requirements, 22 domains), Law 18-07 and Decree 20-05, with a Statement of applicability
+- RNSI matrix per site and period, exported to PDF and Excel
+- Daily checklists on a phone, with photos and proof
+- Corrective actions closed only with proof and another person's sign-off
+- Evidence vault (SHA-256) and an audit log nobody can quietly edit
+- Framework audits with a compliance score
+- Asset register from Wazuh and Zabbix, with racks, ports and cables
+- Access grants and software licences registers
+- Register of processing activities synced from the ANPDP portal (credentials never stored)
+- Local or Active Directory sign-in, roles, authenticator app
+- Signed offline updates with backup and automatic rollback; nightly backups
+
+**Coming next:** automated checks · risk register (ISO/IEC 27005) · Law 18-07 depth (DPIA, data subject requests,
+breaches) · business continuity · supplier assessments.
+
+**Pre-beta:** expect rough edges. This repository holds the installable Releases only.
+
+### Install (about 15 minutes)
+
+You need a fresh **Ubuntu Server 24.04** virtual machine: 4 vCPU, 8 GB RAM, 100 GB disk, a fixed IP address.
+Replace `X.Y.Z` with the newest version from the [Releases page](https://github.com/0uss4m4/israa-releases/releases).
+
+```sh
+mkdir -p ~/israa && cd ~/israa
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/israa-X.Y.Z.tar
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/install.sh
+chmod +x install.sh
+sudo ./install.sh
+```
+
+1. Check the **root key fingerprint** it prints: `5c29:5c23:77e1:55d1:5dfd:6623:8ca5:6365`. If it differs, stop
+   (Ctrl-C).
+2. Answer three questions: a DNS name, an IP address for phones, a backup folder.
+3. Open the address it prints, enter the one-time **setup token** and create the first Admin.
+
+No internet at the site? Copy both files in by USB and run the same commands from `chmod`.
+
+### Update
+
+```sh
+sudo israa update --latest
+```
+
+ISRAA takes a backup first and rolls back by itself if the update fails. `sudo israa status` shows the version and
+this server's **Appliance id**.
+
+### Licence
+
+Updates need an ISRAA licence. Without a valid one, ISRAA becomes **read-only** 30 days after first use (or 30 days
+after maintenance ends). Reading, evidence download and backups keep working. To get a licence, send your Appliance id
+to the address below.
+
+### Feedback
+
+Every remark helps: what was unclear, what broke, what you would need. Write to **doctorhou0[@]gmail.com**.
+
+---
+
+## Français
+
+ISRAA est une plateforme installée chez vous pour les équipes informatique et sécurité en Algérie. Elle est livrée
+avec le référentiel national de sécurité de l'information (**RNSI**) et la **loi 18-07** sur la protection des
+données à caractère personnel, prêts à l'emploi. Elle fonctionne sur votre propre serveur, en arabe, français et
+anglais, sans jamais avoir besoin d'Internet.
+
+### Nouveautés de la 1.3
+
+- **Actifs :** relations, baies, ports et câbles suivis à travers les panneaux de brassage ; plan de baie imprimé
+  avec QR code ; ports proposés depuis Zabbix et Wazuh et acceptés en masse.
+- **Droits d'accès :** qui a accès à quelle application, justifié par un formulaire signé ; un contrôle quotidien
+  liste les accès sans formulaire signé.
+- **Licences logicielles :** un registre avec rappels de renouvellement, preuves et import CSV.
+- **Licence ISRAA :** sans licence valide, ISRAA passe en lecture seule (voir [Licence](#licence-1)).
+
+### Fonctionnalités
+
+**Disponible**
+
+- RNSI 2020 (510 exigences, 22 domaines), loi 18-07 et décret 20-05, avec déclaration d'applicabilité
+- Matrice RNSI par site et période, export PDF et Excel
+- Checklists quotidiennes sur téléphone, avec photos et preuves
+- Actions correctives clôturées uniquement avec preuve et validation par une autre personne
+- Coffre de preuves (SHA-256) et journal d'audit infalsifiable
+- Audits par référentiel avec score de conformité
+- Inventaire des actifs depuis Wazuh et Zabbix, avec baies, ports et câbles
+- Registres des droits d'accès et des licences logicielles
+- Registre des traitements synchronisé depuis le portail de l'ANPDP (identifiants jamais conservés)
+- Connexion locale ou Active Directory, rôles, application d'authentification
+- Mises à jour signées hors ligne avec sauvegarde et retour arrière automatique ; sauvegardes nocturnes
+
+**Bientôt :** contrôles automatiques · registre des risques (ISO/IEC 27005) · loi 18-07 approfondie (AIPD, demandes
+des personnes, violations) · continuité d'activité · évaluation des fournisseurs.
+
+**Pré-bêta :** quelques imperfections sont possibles. Ce dépôt contient uniquement les versions installables.
+
+### Installer (environ 15 minutes)
+
+Il vous faut une machine virtuelle **Ubuntu Server 24.04** neuve : 4 vCPU, 8 Go de RAM, 100 Go de disque, une
+adresse IP fixe. Remplacez `X.Y.Z` par la version la plus récente de la
+[page des versions](https://github.com/0uss4m4/israa-releases/releases).
+
+```sh
+mkdir -p ~/israa && cd ~/israa
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/israa-X.Y.Z.tar
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/install.sh
+chmod +x install.sh
+sudo ./install.sh
+```
+
+1. Vérifiez l'**empreinte de la clé racine** affichée : `5c29:5c23:77e1:55d1:5dfd:6623:8ca5:6365`. Si elle
+   diffère, arrêtez (Ctrl-C).
+2. Répondez à trois questions : un nom DNS, une adresse IP pour les téléphones, un dossier de sauvegarde.
+3. Ouvrez l'adresse affichée, saisissez le **jeton d'installation** à usage unique et créez le premier Admin.
+
+Pas d'Internet sur le site ? Copiez les deux fichiers par clé USB et lancez les mêmes commandes à partir de `chmod`.
+
+### Mettre à jour
+
+```sh
+sudo israa update --latest
+```
+
+ISRAA fait d'abord une sauvegarde et revient seul en arrière si la mise à jour échoue. `sudo israa status` affiche
+la version et l'**identifiant d'appliance** de ce serveur.
+
+### Licence
+
+Les mises à jour nécessitent une licence ISRAA. Sans licence valide, ISRAA passe en **lecture seule** 30 jours
+après la première utilisation (ou 30 jours après la fin de la maintenance). La consultation, le téléchargement des
+preuves et les sauvegardes continuent de fonctionner. Pour obtenir une licence, envoyez votre identifiant
+d'appliance à l'adresse ci-dessous.
+
+### Vos retours
+
+Chaque remarque compte : ce qui n'était pas clair, ce qui a cassé, ce dont vous auriez besoin. Écrivez à
+**doctorhou0[@]gmail.com**.
+
+---
+
+## العربية
 
 <div dir="rtl">
 
-**العربية** — المرجع RNSI 2020 كاملًا (إصدار L06، النسخة النهائية، وزارة البريد والاتصالات/EADN) قابل للتصفح
-متطلبًا بمتطلب: **510 متطلبات موزّعة على 22 مجالًا**، لكل منها رقمها الرسمي وقسمها وصفحتها في النص الرسمي،
-وإرشاداتها ومكافئاتها في ISO/IEC 27001. تُتابَع التغطية وقابلية التطبيق والضوابط المرتبطة لكل متطلب، ويُتحقّق من
-كل استيراد مقابل النص الرسمي (الأرقام المكررة، وبصمة SHA-256 للحزمة).
+إسراء منصة تُثبَّت على خوادمكم، موجّهة لفرق المعلوماتية والأمن في الجزائر. تأتي جاهزة مع المرجع الوطني لأمن
+المعلومات (**RNSI**) و**القانون 18-07** المتعلق بحماية المعطيات ذات الطابع الشخصي. تعمل على خادمكم الخاص، بالعربية
+والفرنسية والإنجليزية، ودون الحاجة إلى الإنترنت.
+
+### الجديد في الإصدار 1.3
+
+- **الأصول:** العلاقات والخزائن والمنافذ والكوابل متتبَّعة عبر لوحات التوصيل؛ مخطط خزانة مطبوع برمز QR؛ منافذ
+  مقترحة من Zabbix وWazuh تُقبل دفعة واحدة.
+- **صلاحيات الوصول:** من يملك الوصول إلى أي تطبيق، مدعومًا باستمارة موقّعة؛ فحص يومي يُظهر الوصول دون استمارة موقّعة.
+- **تراخيص البرمجيات:** سجل مع تذكيرات التجديد والأدلة والاستيراد من CSV.
+- **ترخيص إسراء:** دون ترخيص صالح تصبح إسراء للقراءة فقط (انظر الترخيص أدناه).
+
+### الميزات
+
+**متوفر الآن**
+
+- المرجع RNSI 2020 (510 متطلبات، 22 مجالًا) والقانون 18-07 والمرسوم 20-05، مع بيان قابلية التطبيق
+- مصفوفة RNSI حسب الموقع والفترة، مع التصدير إلى PDF وExcel
+- قوائم تحقق يومية على الهاتف، بالصور والأدلة
+- إجراءات تصحيحية لا تُغلق إلا بدليل ومصادقة شخص آخر
+- خزنة أدلة (SHA-256) وسجل تدقيق لا يمكن تعديله خفية
+- تدقيقات حسب الإطار مع درجة امتثال
+- سجل الأصول من Wazuh وZabbix، مع الخزائن والمنافذ والكوابل
+- سجلا صلاحيات الوصول وتراخيص البرمجيات
+- سجل المعالجات مُزامَن من بوابة السلطة الوطنية ANPDP (بيانات الدخول لا تُحفظ أبدًا)
+- دخول محلي أو عبر Active Directory، أدوار، تطبيق مصادقة
+- تحديثات موقّعة دون إنترنت مع نسخ احتياطي وتراجع تلقائي؛ نسخ احتياطي ليلي
+
+**قريبًا:** فحوص تلقائية · سجل المخاطر (ISO/IEC 27005) · تعميق القانون 18-07 (تقييم الأثر، طلبات الأشخاص،
+الانتهاكات) · استمرارية النشاط · تقييم الموردين.
+
+**ما قبل النسخة التجريبية:** قد تصادفون بعض النقائص. يحتوي هذا المستودع على الإصدارات القابلة للتثبيت فقط.
+
+### التثبيت (حوالي 15 دقيقة)
+
+تحتاجون إلى آلة افتراضية جديدة بنظام **Ubuntu Server 24.04**: 4 معالجات افتراضية، 8 جيغابايت ذاكرة، 100 جيغابايت
+قرص، وعنوان IP ثابت. استبدلوا `X.Y.Z` بأحدث إصدار من
+[صفحة الإصدارات](https://github.com/0uss4m4/israa-releases/releases).
 
 </div>
+
+```sh
+mkdir -p ~/israa && cd ~/israa
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/israa-X.Y.Z.tar
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/install.sh
+chmod +x install.sh
+sudo ./install.sh
+```
+
+<div dir="rtl">
+
+1. تحقّقوا من **بصمة المفتاح الجذري** المعروضة: `5c29:5c23:77e1:55d1:5dfd:6623:8ca5:6365`. إن اختلفت، توقّفوا
+   (Ctrl-C).
+2. أجيبوا عن ثلاثة أسئلة: اسم DNS، عنوان IP للهواتف، مجلد النسخ الاحتياطي.
+3. افتحوا العنوان المعروض، وأدخلوا **رمز الإعداد** الصالح لمرة واحدة، وأنشئوا أول حساب مسؤول (Admin).
+
+لا يوجد إنترنت في الموقع؟ انسخوا الملفين عبر USB ونفّذوا الأوامر نفسها بدءًا من `chmod`.
+
+### التحديث
+
+</div>
+
+```sh
+sudo israa update --latest
+```
+
+<div dir="rtl">
+
+تأخذ إسراء نسخة احتياطية أولًا وتتراجع تلقائيًا إن فشل التحديث. يعرض الأمر `sudo israa status` الإصدار
+و**معرّف الجهاز** (Appliance id) لهذا الخادم.
+
+### الترخيص
+
+تتطلب التحديثات ترخيص إسراء. دون ترخيص صالح، تصبح إسراء **للقراءة فقط** بعد 30 يومًا من أول استعمال (أو 30 يومًا
+بعد انتهاء الصيانة). تبقى القراءة وتنزيل الأدلة والنسخ الاحتياطي تعمل. للحصول على ترخيص، أرسلوا معرّف الجهاز إلى
+العنوان أدناه.
+
+### ملاحظاتكم
+
+كل ملاحظة تفيدنا: ما لم يكن واضحًا، ما تعطّل، ما تحتاجونه. راسلونا على **doctorhou0[@]gmail.com**.
+
+</div>
+
+---
+
+## Screenshots · Captures · لقطات الشاشة
+
+**RNSI 2020** — browsing the framework · parcourir le référentiel · تصفّح المرجع
 
 <p align="center">
   <img src="docs/rnsi-2020-frameworks-ar.gif" alt="Browsing the RNSI 2020 framework in ISRAA (Arabic)" width="760">
@@ -61,27 +277,7 @@ suivis par exigence, et chaque import est vérifié contre le texte officiel (nu
   <img src="docs/rnsi-2020-requirement-detail-ar.png" alt="Requirement detail with guidance and control mapping (Arabic)" width="420">
 </p>
 
-## Law 18-07 register, synced with the ANPDP portal · Registre 18-07 synchronisé avec l'ANPDP · سجل 18-07 مُزامَن مع بوابة السلطة الوطنية
-
-**English** — ISRAA signs in to the ANPDP portal on your behalf, reads your declarations (*traitements*,
-*déclarations*, *autorisations*, sub-processors) and reconciles them with the register: new, modified and
-no-longer-listed entries. Portal credentials are used for that single sync and are never stored. A second sync
-against an unchanged portal changes nothing — no duplicates — and the owner you assigned is never overwritten.
-
-**Français** — ISRAA se connecte au portail de l'ANPDP en votre nom, lit vos déclarations (*traitements*,
-*déclarations*, *autorisations*, sous-traitants) et les rapproche du registre : entrées nouvelles, modifiées ou
-disparues du portail. Les identifiants du portail servent à cette seule synchronisation et ne sont jamais
-conservés. Une deuxième synchronisation sur un portail inchangé ne change rien — aucun doublon — et le responsable
-que vous avez désigné n'est jamais écrasé.
-
-<div dir="rtl">
-
-**العربية** — يسجّل ISRAA الدخول إلى بوابة السلطة الوطنية نيابة عنكم، ويقرأ تصريحاتكم (المعالجات، التصريحات،
-التراخيص، المعالجون من الباطن) ويطابقها مع السجل: مدخلات جديدة أو معدّلة أو لم تعد على البوابة. تُستعمل بيانات
-الدخول لهذه المزامنة وحدها ولا تُحفظ أبدًا. والمزامنة الثانية على بوابة لم تتغيّر لا تغيّر شيئًا: لا تكرار، ولا
-يُستبدل المسؤول الذي عيّنتموه.
-
-</div>
+**ANPDP sync** — Law 18-07 register · registre 18-07 · سجل 18-07
 
 <p align="center">
   <img src="docs/anpdp-sync-result-ar.png" alt="ANPDP sync result: 41 processing activities, 1 declaration in progress, 4 authorisations, 2 sub-processors; 0 new, 0 modified, 0 removed" width="520">
@@ -91,80 +287,7 @@ que vous avez désigné n'est jamais écrasé.
   <img src="docs/anpdp-sync-register-ar.png" alt="Register of processing activities after a re-sync: 46 rows, 0 new, 0 modified, 0 removed" width="820">
 </p>
 
-*Screenshots: ANPDP registration numbers and processing names masked.*
-
-## Features · Fonctionnalités · الميزات
-
-**Available now · Disponible · متوفر الآن**
-
-| English | Français | العربية |
-|---|---|---|
-| RNSI 2020, Law 18-07 and Decree 20-05 ready to use, with a Statement of applicability | RNSI 2020, loi 18-07 et décret 20-05 prêts à l'emploi, avec déclaration d'applicabilité | المرجع RNSI 2020 والقانون 18-07 والمرسوم 20-05 جاهزة، مع بيان قابلية التطبيق |
-| RNSI matrix per site and period, exported to PDF and Excel | Matrice RNSI par site et période, export PDF et Excel | مصفوفة RNSI حسب الموقع والفترة، مع التصدير إلى PDF وExcel |
-| Daily checklists on a phone, with photos and proof | Checklists quotidiennes sur téléphone, avec photos et preuves | قوائم تحقق يومية على الهاتف، بالصور والأدلة |
-| Corrective actions closed only with proof and another person's sign-off | Actions correctives clôturées uniquement avec preuve et validation par une autre personne | إجراءات تصحيحية لا تُغلق إلا بدليل ومصادقة شخص آخر |
-| Evidence vault (SHA-256) and an audit log nobody can quietly edit | Coffre de preuves (SHA-256) et journal d'audit infalsifiable | خزنة أدلة (SHA-256) وسجل تدقيق لا يمكن تعديله خفية |
-| Framework audits with a compliance score | Audits par référentiel avec score de conformité | تدقيقات حسب الإطار مع درجة امتثال |
-| Asset register filled from Wazuh and Zabbix, approved by a person | Inventaire des actifs alimenté par Wazuh et Zabbix, validé par une personne | سجل الأصول من Wazuh وZabbix، بمصادقة شخص |
-| Register of processing activities synced from the ANPDP portal | Registre des traitements synchronisé depuis le portail de l'ANPDP | سجل المعالجات مُزامَن من بوابة ANPDP |
-| Local or Active Directory sign-in, roles, authenticator app | Connexion locale ou Active Directory, rôles, application d'authentification | دخول محلي أو عبر Active Directory، أدوار، تطبيق مصادقة |
-| Signed offline updates with backup and automatic rollback; nightly backups | Mises à jour signées hors ligne avec sauvegarde et retour arrière automatique ; sauvegardes nocturnes | تحديثات موقّعة دون إنترنت مع نسخ احتياطي وتراجع تلقائي؛ نسخ احتياطي ليلي |
-
-**Coming next · Bientôt · قريبًا**
-
-| English | Français | العربية |
-|---|---|---|
-| Asset page with live state from Zabbix and Wazuh | Fiche actif avec état en direct depuis Zabbix et Wazuh | صفحة الأصل بحالته المباشرة من Zabbix وWazuh |
-| Automated checks: a failed backup becomes a failed check | Contrôles automatiques : une sauvegarde échouée devient un contrôle en échec | فحوص تلقائية: النسخ الاحتياطي الفاشل يصبح فحصًا فاشلًا |
-| Risk register aligned with ISO/IEC 27005 | Registre des risques aligné sur l'ISO/IEC 27005 | سجل المخاطر وفق ISO/IEC 27005 |
-| Law 18-07 depth: DPIA, data subject requests, breaches, ANPDP filings | Loi 18-07 approfondie : AIPD, demandes des personnes, violations, déclarations ANPDP | تعميق القانون 18-07: تقييم الأثر، طلبات الأشخاص، الانتهاكات، تصريحات ANPDP |
-| Business continuity: BIA, recovery plans and tests | Continuité d'activité : BIA, plans et tests de reprise | استمرارية النشاط: تحليل الأثر، خطط واختبارات الاستعادة |
-| Supplier and third-party assessments | Évaluation des fournisseurs et tiers | تقييم الموردين والأطراف الثالثة |
-
-**Pre-beta:** expect rough edges. This repository holds the installable Releases only.
-
-## What you need
-
-- A fresh **Ubuntu Server 24.04** virtual machine: 4 vCPU, 8 GB RAM, 100 GB disk, a fixed IP address
-- About 15 minutes
-
-## Install
-
-Take the newest Release from the [Releases page](https://github.com/0uss4m4/israa-releases/releases) and replace
-`X.Y.Z` with its version:
-
-```sh
-mkdir -p ~/israa && cd ~/israa
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/israa-X.Y.Z.tar
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/install.sh
-chmod +x install.sh
-sudo ./install.sh
-```
-
-1. The installer checks the Release's signature and prints the **ISRAA root key fingerprint**. It must be
-   `5c29:5c23:77e1:55d1:5dfd:6623:8ca5:6365`. If it differs, stop (Ctrl-C).
-2. It asks for a DNS name, an IP address for phones and a backup folder, then asks you to confirm.
-3. It sets everything up and prints the address and a one-time **setup token**.
-4. Open the address in a browser, enter the token and create the first Admin account.
-
-No internet at the site? Copy both files in by USB and run the same command.
-
-## Update
-
-```sh
-sudo israa update --latest
-```
-
-ISRAA takes a backup first and rolls back by itself if the update fails. `sudo israa status` shows the version and
-this server's **Appliance id**.
-
-ISRAA keeps working without a licence; a licence is only needed to receive updates. To get one, send your
-Appliance id to the address below.
-
-## Feedback
-
-Testing ISRAA? Every remark helps: what was unclear, what broke, what you would need.
-Write to **doctorhou0[@]gmail.com**.
+*ANPDP registration numbers and processing names masked.*
 
 ---
 
