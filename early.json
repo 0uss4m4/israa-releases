@@ -9,46 +9,6 @@
       "sha256": "b3e5706f56363f410e8d7e15f144e87956f81ce86741857b48fa522bc5b62523",
       "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.3.3/israa-1.3.3.tar",
       "notes": "- Create a patch panel also offered when the rack has one (#259)\n- Proposed name for a patch panel made on the spot (#259)\n- Patch panel column on a device's Interfaces (#259)\n- Through a patch panel, added onto a cable (#259, D-192)\n- Cable suggestions through patch panels, seen behind (#258, D-189 (5))\n- Numbered pages for long lists\n- Unknown devices as a table, one row per MAC (#256)\n- Cable mismatch Review item, keep, move or end (#257, D-189 (7))\n- Unknown devices link to an Asset like discovered devices (#256)\n- Read the Sophos SFOS template's uptime, CPU, memory, disk and firmware (#255)\n- Unknown devices from switch LLDP and MAC tables (#256, D-189 (6))\n- Cable suggestions by IP through the firewall ARP table (#255, D-189 (10))\n- Inferred Cable suggestions from the MAC table (#254, D-189 tier C)\n- Cable suggestions for end devices from LLDP (#253, D-189 tier B)\n- Cable suggestions from LLDP, backbone links (#252, D-189 tier A)\n- Breadcrumb ends with the open Asset's or Licence's name\n- Breadcrumb module, group and page lead to their pages\n- Assets list shows each class's own columns (#251)\n- A copied serial never auto-links; \"Not this asset\" undoes a wrong link\n- Criticality on every Asset, set by Admin or RSSI (#249)\n- Add asset as a stepper with one Model field (D-191)\n- Add asset starts with class tiles; SIM cards use the SIM card form (#248)\n- Planned, Active, Retired lifecycle for VM and Software & services (#247)\n- Owner on every Asset; Person becomes User (#246)\n- VM, Application and Backup job hide Location, never No location (#245)\n- Powered by a UPS or PDU, down or At risk in Blast radius (#250)\n- A SIM card page opens on its SIM tab, no Overview or Blast radius (#244)\n- A linked source fills a blank serial and Model (D-190)\n- Asset pages fit each class; no Replace on logical classes (#244)\n- A SIM card export leaves Retired cards out (#198)\n- A Missed run raises one Finding per template (D-187, #242)\n- All OK passes the items with nothing to prove (D-182)\n- A patch panel Port's number cannot be renamed\n- Name a patch panel Port without losing its number\n- Show Blast radius only on layouts that can be depended on (#241)\n- Ship the Off-server copy procedure as a Job aid (D-156, D-143)\n"
-    },
-    {
-      "version": "1.3.2",
-      "release_date": "2026-12-05",
-      "size": 1272535040,
-      "sha256": "f247f239eb20517267530bf61a799a3130cdb318b73132bcab21d35596cdfa29",
-      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.3.2/israa-1.3.2.tar",
-      "notes": "- Import Software licences by CSV (#233, D-180)\n- Read-only without a valid ISRAA licence (D-181, OQ-40)\n- Software licence renewal reminders and My work (#232, D-180)\n- Evidence on a Software licence and the Application page list (#231, D-180)\n- Software licences register, page, form and Cancel (#230, D-180)\n- Load existing Access grants by CSV (#218, D-177)\n- The daily Check \"Access without a signed form\" (#220, D-177)\n- One signed form's scan covers several Access grants (#219, D-177)\n- Directory and mailbox grants known from AD runs (#217, D-177)\n- Record and revoke an Access grant by hand (#216, D-177)\n- Access levels on an Application (#221, D-177)\n- Fail runs a killed worker left Running\n"
-    },
-    {
-      "version": "1.3.1",
-      "release_date": "2026-12-03",
-      "size": 1261649920,
-      "sha256": "881860e648d692af8e01e1816810fdc7ba35d6fd3c797621c12e03e3acb791bf",
-      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.3.1/israa-1.3.1.tar",
-      "notes": "- Maintenance: documentation and internal changes only.\n"
-    },
-    {
-      "version": "1.2.6",
-      "release_date": "2026-12-03",
-      "size": 1260349440,
-      "sha256": "2a7af12226b4286420c45aea920d1ce76e0fe631e6a385c7286df1a0a4da5d90",
-      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.2.6/israa-1.2.6.tar",
-      "notes": "- Skip old domain computers, Seen by Active Directory (#186, D-169)\n- Domain computers into the Review queue and Assets (#185, D-169)\n- Set up and test the Active Directory Connector (#184, D-169)\n"
-    },
-    {
-      "version": "1.3.0",
-      "release_date": "2026-12-02",
-      "size": 1257605120,
-      "sha256": "d4331a464779b1e00f8b74dd89e87cb7e4c2e2f5847703ef0a298ad6b3fbb276",
-      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.3.0/israa-1.3.0.tar",
-      "notes": "- A Backup job may Depend on an Asset (#175, D-168)\n- A Wazuh Port shows the state Zabbix reports (#180)\n- PC and server Ports proposed from Wazuh (#180, D-166)\n- Network core and Blast radius (#175, D-165, D-166)\n- The Asset page says Interfaces instead of Ports (D-167)\n- An installed Asset's Location is its rack's (D-167)\n- Retire ends Relationships; Replace an Asset (#174, D-165, D-166)\n- Printed Rack map with QR code (#179, D-166)\n- CSV import of Relationships and patch panel Ports (#176, D-165, D-166)\n- An accepted Port's interface is listed once (#177)\n- Accepting a full switch's Ports no longer fails (#177)\n- Ports proposed from Zabbix, accepted in bulk (#177, D-166)\n- Class pages and the Assets table, no drawer (#178, D-166)\n- Ports, cables and rack positions, traced through patch panels (#173, D-166)\n- Relationships on the Asset page (#172, D-165)\n"
-    },
-    {
-      "version": "1.2.5",
-      "release_date": "2026-11-28",
-      "size": 1249925120,
-      "sha256": "1b0d0e01a4425790e5a49d98c9d49b17fc85aa5ba45b8628daf9467deafb8ccd",
-      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.2.5/israa-1.2.5.tar",
-      "notes": "- Compile the Release backend to .so with Nuitka (D-164)\n"
     }
   ]
 }

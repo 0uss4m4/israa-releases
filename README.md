@@ -2,7 +2,7 @@
 
 **[English](#english) · [Français](#français) · [العربية](#العربية)**
 
-Latest Release: **1.3.2** (early) · [All Releases](https://github.com/0uss4m4/israa-releases/releases)
+Latest Release: **1.3.3** (early) · [All Releases](https://github.com/0uss4m4/israa-releases/releases)
 
 <p align="center">
   <img src="docs/rnsi-matrix-fr.png" alt="RNSI compliance matrix (French)" width="640">
@@ -22,6 +22,9 @@ server, in Arabic, French and English, and never needs the internet.
 
 - **Assets:** relationships, racks, ports and cables traced through patch panels; a printed rack map with a QR code;
   ports proposed from Zabbix and Wazuh and accepted in bulk.
+- **Cables found for you (1.3.3):** cable suggestions read from switch LLDP and MAC tables and the firewall ARP
+  table, through patch panels; unknown devices listed for review; every asset has an owner, a criticality and its
+  UPS or PDU.
 - **Access grants:** who has access to which application, backed by a signed form; a daily check lists access
   with no signed form.
 - **Software licences:** a register with renewal reminders, evidence and CSV import.
@@ -100,6 +103,9 @@ anglais, sans jamais avoir besoin d'Internet.
 
 - **Actifs :** relations, baies, ports et câbles suivis à travers les panneaux de brassage ; plan de baie imprimé
   avec QR code ; ports proposés depuis Zabbix et Wazuh et acceptés en masse.
+- **Câbles trouvés pour vous (1.3.3) :** suggestions de câbles lues dans les tables LLDP et MAC des commutateurs
+  et la table ARP du pare-feu, à travers les panneaux de brassage ; appareils inconnus listés pour revue ; chaque
+  actif a un responsable, une criticité et son onduleur ou PDU.
 - **Droits d'accès :** qui a accès à quelle application, justifié par un formulaire signé ; un contrôle quotidien
   liste les accès sans formulaire signé.
 - **Licences logicielles :** un registre avec rappels de renouvellement, preuves et import CSV.
@@ -182,6 +188,8 @@ Chaque remarque compte : ce qui n'était pas clair, ce qui a cassé, ce dont vou
 
 - **الأصول:** العلاقات والخزائن والمنافذ والكوابل متتبَّعة عبر لوحات التوصيل؛ مخطط خزانة مطبوع برمز QR؛ منافذ
   مقترحة من Zabbix وWazuh تُقبل دفعة واحدة.
+- **الكوابل تُكتشف لكم (1.3.3):** اقتراحات كوابل مقروءة من جداول LLDP وMAC في المبدّلات وجدول ARP في الجدار
+  الناري، عبر لوحات التوصيل؛ الأجهزة المجهولة معروضة للمراجعة؛ لكل أصل مسؤول ودرجة أهمية ومصدر طاقته (UPS أو PDU).
 - **صلاحيات الوصول:** من يملك الوصول إلى أي تطبيق، مدعومًا باستمارة موقّعة؛ فحص يومي يُظهر الوصول دون استمارة موقّعة.
 - **تراخيص البرمجيات:** سجل مع تذكيرات التجديد والأدلة والاستيراد من CSV.
 - **ترخيص إسراء:** دون ترخيص صالح تصبح إسراء للقراءة فقط (انظر الترخيص أدناه).
