@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.3.3",
+      "release_date": "2026-12-06",
+      "size": 1133445120,
+      "sha256": "b3e5706f56363f410e8d7e15f144e87956f81ce86741857b48fa522bc5b62523",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.3.3/israa-1.3.3.tar",
+      "notes": "- Create a patch panel also offered when the rack has one (#259)\n- Proposed name for a patch panel made on the spot (#259)\n- Patch panel column on a device's Interfaces (#259)\n- Through a patch panel, added onto a cable (#259, D-192)\n- Cable suggestions through patch panels, seen behind (#258, D-189 (5))\n- Numbered pages for long lists\n- Unknown devices as a table, one row per MAC (#256)\n- Cable mismatch Review item, keep, move or end (#257, D-189 (7))\n- Unknown devices link to an Asset like discovered devices (#256)\n- Read the Sophos SFOS template's uptime, CPU, memory, disk and firmware (#255)\n- Unknown devices from switch LLDP and MAC tables (#256, D-189 (6))\n- Cable suggestions by IP through the firewall ARP table (#255, D-189 (10))\n- Inferred Cable suggestions from the MAC table (#254, D-189 tier C)\n- Cable suggestions for end devices from LLDP (#253, D-189 tier B)\n- Cable suggestions from LLDP, backbone links (#252, D-189 tier A)\n- Breadcrumb ends with the open Asset's or Licence's name\n- Breadcrumb module, group and page lead to their pages\n- Assets list shows each class's own columns (#251)\n- A copied serial never auto-links; \"Not this asset\" undoes a wrong link\n- Criticality on every Asset, set by Admin or RSSI (#249)\n- Add asset as a stepper with one Model field (D-191)\n- Add asset starts with class tiles; SIM cards use the SIM card form (#248)\n- Planned, Active, Retired lifecycle for VM and Software & services (#247)\n- Owner on every Asset; Person becomes User (#246)\n- VM, Application and Backup job hide Location, never No location (#245)\n- Powered by a UPS or PDU, down or At risk in Blast radius (#250)\n- A SIM card page opens on its SIM tab, no Overview or Blast radius (#244)\n- A linked source fills a blank serial and Model (D-190)\n- Asset pages fit each class; no Replace on logical classes (#244)\n- A SIM card export leaves Retired cards out (#198)\n- A Missed run raises one Finding per template (D-187, #242)\n- All OK passes the items with nothing to prove (D-182)\n- A patch panel Port's number cannot be renamed\n- Name a patch panel Port without losing its number\n- Show Blast radius only on layouts that can be depended on (#241)\n- Ship the Off-server copy procedure as a Job aid (D-156, D-143)\n"
+    },
+    {
       "version": "1.3.2",
       "release_date": "2026-12-05",
       "size": 1272535040,
