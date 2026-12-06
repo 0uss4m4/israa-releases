@@ -56,12 +56,12 @@ breaches) · business continuity · supplier assessments.
 Connectors read from the tools you already run, through their APIs: no network scanning. What they read is
 proposed, and a person accepts it.
 
-| Connector | What it brings into ISRAA |
+| Connector | Status |
 |---|---|
-| Wazuh | PCs and servers, their software and network interfaces |
-| Zabbix | Network devices, ports, cables (LLDP, MAC and ARP tables), firewall health |
-| Active Directory | Sign-in, users, directory and mailbox access |
-| ANPDP portal | Your Law 18-07 declarations, into the register of processing activities |
+| Wazuh | ✅ Ready |
+| Zabbix | ✅ Ready |
+| Active Directory | ✅ Ready |
+| ANPDP portal | ✅ Ready |
 
 More connectors are coming.
 
@@ -151,12 +151,12 @@ des personnes, violations) · continuité d'activité · évaluation des fournis
 Les connecteurs lisent les outils que vous utilisez déjà, par leurs API : aucun scan du réseau. Ce qu'ils lisent
 est proposé, et une personne l'accepte.
 
-| Connecteur | Ce qu'il apporte à ISRAA |
+| Connecteur | État |
 |---|---|
-| Wazuh | PC et serveurs, leurs logiciels et interfaces réseau |
-| Zabbix | Équipements réseau, ports, câbles (tables LLDP, MAC et ARP), état du pare-feu |
-| Active Directory | Connexion, utilisateurs, accès à l'annuaire et aux boîtes mail |
-| Portail de l'ANPDP | Vos déclarations loi 18-07, dans le registre des traitements |
+| Wazuh | ✅ Prêt |
+| Zabbix | ✅ Prêt |
+| Active Directory | ✅ Prêt |
+| Portail de l'ANPDP | ✅ Prêt |
 
 D'autres connecteurs arrivent.
 
@@ -248,12 +248,12 @@ Chaque remarque compte : ce qui n'était pas clair, ce qui a cassé, ce dont vou
 تقرأ الموصّلات من الأدوات التي تستعملونها أصلًا، عبر واجهاتها البرمجية: دون أي مسح للشبكة. ما تقرؤه يُقترح، ويقبله
 شخص.
 
-| الموصّل | ما يجلبه إلى إسراء |
+| الموصّل | الحالة |
 |---|---|
-| Wazuh | الحواسيب والخوادم، برمجياتها وواجهاتها الشبكية |
-| Zabbix | أجهزة الشبكة والمنافذ والكوابل (جداول LLDP وMAC وARP)، وحالة الجدار الناري |
-| Active Directory | تسجيل الدخول، المستخدمون، الوصول إلى الدليل وصناديق البريد |
-| بوابة السلطة الوطنية ANPDP | تصريحاتكم وفق القانون 18-07، في سجل المعالجات |
+| Wazuh | ✅ جاهز |
+| Zabbix | ✅ جاهز |
+| Active Directory | ✅ جاهز |
+| بوابة السلطة الوطنية ANPDP | ✅ جاهز |
 
 موصّلات أخرى قادمة.
 
