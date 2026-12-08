@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.3.5",
+      "release_date": "2026-12-08",
+      "size": 1134223360,
+      "sha256": "baa8e323ef1bce11ab7d7dfaf40dacc785cea9241dae17d77666fb7e58050ac6",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.3.5/israa-1.3.5.tar",
+      "notes": "- Payment terminal page with network, TID, counter peers and a to-check rail (D-239)\n- Dependencies and backups as facts on software pages (D-238)\n- Software and services pages with where it runs, licences, access and a to-check rail (D-237)\n- Computer page as a main column and a sticky alerts rail (D-236)\n- Computer alerts in their own column, blast radius under health (D-235)\n- Computer top card as a spec sheet with an icon per fact (D-234)\n- Computer top card tinted with empties in one line; security card is the donut (D-233)\n- Computer details as facts in the top strip, a click opens the full list (D-232)\n- Computer page — identity strip, health, hardening donut, needs updating, installed software (D-231)\n- Asset page is one page, sections as summary rows that open their detail (D-230)\n- Asset page alerts without scroll box, trends in the cards, tabs grouped in four, compact Register (D-229)\n- Overview names unreported widgets in one line, no empty Blast radius or Graphs on a workstation (D-227 checked, D-228)\n- Asset page actions are one sideways row on a phone, Edit first (D-226 checked, D-227)\n- SIM card page draws the card, Holder card, no Register panel (D-225 checked, D-226)\n- SIM card page reads, Edit changes; Register drops fields a SIM has not (D-225)\n"
+    },
+    {
       "version": "1.3.4",
       "release_date": "2026-12-08",
       "size": 1134192640,
