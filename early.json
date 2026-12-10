@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.3.8",
+      "release_date": "2026-12-10",
+      "size": 1145159680,
+      "sha256": "67d36f24337c6742af82ef161a990d56736b74f1fa81625a0c9bd7f88f9cbf8d",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/israa-1.3.8.tar",
+      "notes": "- Interfaces table has no inner scroll and tighter cells to fit a laptop\n- Switch port map drops logical interfaces (oobm, VLANs) and draws larger ports\n- Sign-in brand panel gets the flag's crescent and star on the seam, zellij and IT/GRC traces\n"
+    },
+    {
       "version": "1.3.7",
       "release_date": "2026-12-10",
       "size": 1145159680,
