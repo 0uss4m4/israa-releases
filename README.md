@@ -2,7 +2,7 @@
 
 **[English](#english) · [Français](#français) · [العربية](#العربية)**
 
-Latest Release: **1.3.8** (early) · [All Releases](https://github.com/0uss4m4/israa-releases/releases)
+Latest Release: **1.3.9** (early) · [All Releases](https://github.com/0uss4m4/israa-releases/releases)
 
 <p align="center">
   <img src="docs/rnsi-matrix-fr.png" alt="RNSI compliance matrix (French)" width="640">
@@ -72,8 +72,8 @@ These commands install the latest Release.
 
 ```sh
 mkdir -p ~/israa && cd ~/israa
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/israa-1.3.8.tar
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/install.sh
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.9/israa-1.3.9.tar
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.9/install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
@@ -167,8 +167,8 @@ adresse IP fixe. Ces commandes installent la dernière version.
 
 ```sh
 mkdir -p ~/israa && cd ~/israa
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/israa-1.3.8.tar
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/install.sh
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.9/israa-1.3.9.tar
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.9/install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
@@ -265,8 +265,8 @@ Chaque remarque compte : ce qui n'était pas clair, ce qui a cassé, ce dont vou
 
 ```sh
 mkdir -p ~/israa && cd ~/israa
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/israa-1.3.8.tar
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/install.sh
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.9/israa-1.3.9.tar
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.9/install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
