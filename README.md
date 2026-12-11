@@ -2,7 +2,7 @@
 
 **[English](#english) · [Français](#français) · [العربية](#العربية)**
 
-Latest Release: **1.3.3** (early) · [All Releases](https://github.com/0uss4m4/israa-releases/releases)
+Latest Release: **1.3.8** (early) · [All Releases](https://github.com/0uss4m4/israa-releases/releases)
 
 <p align="center">
   <img src="docs/rnsi-matrix-fr.png" alt="RNSI compliance matrix (French)" width="640">
@@ -68,12 +68,12 @@ More connectors are coming.
 ### Install (about 15 minutes)
 
 You need a fresh **Ubuntu Server 24.04** virtual machine: 4 vCPU, 8 GB RAM, 100 GB disk, a fixed IP address.
-Replace `X.Y.Z` with the newest version from the [Releases page](https://github.com/0uss4m4/israa-releases/releases).
+These commands install the latest Release.
 
 ```sh
 mkdir -p ~/israa && cd ~/israa
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/israa-X.Y.Z.tar
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/install.sh
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/israa-1.3.8.tar
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
@@ -163,13 +163,12 @@ D'autres connecteurs arrivent.
 ### Installer (environ 15 minutes)
 
 Il vous faut une machine virtuelle **Ubuntu Server 24.04** neuve : 4 vCPU, 8 Go de RAM, 100 Go de disque, une
-adresse IP fixe. Remplacez `X.Y.Z` par la version la plus récente de la
-[page des versions](https://github.com/0uss4m4/israa-releases/releases).
+adresse IP fixe. Ces commandes installent la dernière version.
 
 ```sh
 mkdir -p ~/israa && cd ~/israa
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/israa-X.Y.Z.tar
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/install.sh
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/israa-1.3.8.tar
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
@@ -260,15 +259,14 @@ Chaque remarque compte : ce qui n'était pas clair, ce qui a cassé, ce dont vou
 ### التثبيت (حوالي 15 دقيقة)
 
 تحتاجون إلى آلة افتراضية جديدة بنظام **Ubuntu Server 24.04**: 4 معالجات افتراضية، 8 جيغابايت ذاكرة، 100 جيغابايت
-قرص، وعنوان IP ثابت. استبدلوا `X.Y.Z` بأحدث إصدار من
-[صفحة الإصدارات](https://github.com/0uss4m4/israa-releases/releases).
+قرص، وعنوان IP ثابت. تثبّت هذه الأوامر أحدث إصدار.
 
 </div>
 
 ```sh
 mkdir -p ~/israa && cd ~/israa
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/israa-X.Y.Z.tar
-curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/vX.Y.Z/install.sh
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/israa-1.3.8.tar
+curl -fLO https://github.com/0uss4m4/israa-releases/releases/download/v1.3.8/install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
