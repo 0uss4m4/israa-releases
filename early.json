@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.0",
+      "release_date": "2026-12-13",
+      "size": 1149204480,
+      "sha256": "d440e42f9235614aae481b37d9826608df52ecc55046b47257ea72294e1328c1",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.0/israa-1.4.0.tar",
+      "notes": "- Raw colours become fixed tokens; tests follow D-256\n- Type the Channel index as JSON so mypy --strict passes\n- Audited services open their own transaction (REQ-010)\n- Forbidden install notifications and Overview counts (#303, D-259)\n- Software exceptions for Forbidden installs (#302, D-259)\n- To review decisions drop the version; Windows updates never queue (#301)\n- Software catalogue dates are datetimes, not days (#300, #301)\n- Software catalogue To review queue (#301, D-259)\n- Software catalogue entries and Forbidden installs (#300, D-259)\n- An unmonitored Asset's page leads with its Register\n- Assign Incidents to a group and/or a person (#284)\n- A CUPS IPP Everywhere driver name is never the printer's model (#276)\n- Record and list Incidents (#283)\n"
+    },
+    {
       "version": "1.3.9",
       "release_date": "2026-12-11",
       "size": 1147709440,
