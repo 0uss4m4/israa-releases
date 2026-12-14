@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.1",
+      "release_date": "2026-12-14",
+      "size": 1149532160,
+      "sha256": "1aef804321f1dd0acc13eb6367109d4a31ae732b42ccee20f3dcfe0d98d98941",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.1/israa-1.4.1.tar",
+      "notes": "- Incident shows the Services it affects (#309, D-261 (10))\n- Services page with What it needs (#308, D-261 (10))\n- Services Use hardware (#307, D-261 (3))\n- Software Runs on software (#306, D-261 (6))\n- Services group, Software tree, Internet/WAN link, Tape library (#305, D-261)\n- Module switch-off and component boundaries (#304, D-079)\n"
+    },
+    {
       "version": "1.4.0",
       "release_date": "2026-12-13",
       "size": 1149204480,
