@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.3",
+      "release_date": "2026-12-15",
+      "size": 1150760960,
+      "sha256": "46c85266061b32c8a4d02b21843e8e738c6cda6044d410b97f8d5d8f252bfa92",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.3/israa-1.4.3.tar",
+      "notes": "- Zabbix walk coverage on runs (D-189)\n- Class filter and search in the Incident asset picker (#282, D-258)\n- Incidents on the Asset page; filter by class and Location (#288)\n- Standard ISRAA Network by SNMP Zabbix template (D-189)\n- Append-only Incident notes and photos (#285)\n- Asset removal through hooks, keep component boundaries\n- Documents upload in a dialog (D-263, #312)\n- Remove an asset from the Assets page\n- Remove an asset safely\n- Upload progress on documents (D-263, #312)\n- Documents on Processing activities (D-263, #312)\n"
+    },
+    {
       "version": "1.4.2",
       "release_date": "2026-12-15",
       "size": 1149757440,
