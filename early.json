@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.2",
+      "release_date": "2026-12-15",
+      "size": 1149757440,
+      "sha256": "07bb586b9f75274acc507c2331919afcf7063b5bcfce013e7e07e01fd2dfeed4",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.2/israa-1.4.2.tar",
+      "notes": "- Tooltip provides its own provider (D-264, #323)\n- Toggle tokens (D-264, #319)\n- Table skeleton loading state (D-264, #325)\n- ReUI radio, tabs, accordion, textarea and SectionCard frame (D-264)\n- Compact ReUI search box beside the filter bar (D-264)\n- Calendar marks today with a primary tint and ring (D-264)\n- Evidence, audit log and auth screens on ReUI select, date, checkbox and table (D-264)\n- Evidence and signed-proof pickers use the shared FileDrop (D-264)\n- Shared FileDrop and StepNav on ReUI; last steppers and non-evidence uploads (D-264)\n- Date fields on a ReUI calendar popover (D-264)\n- Searchable ReUI combobox for long people and asset lists (D-264)\n- Selects on the ReUI Native Select (D-264)\n- StatusBadge on ReUI Badge, checkboxes on the shadcn Checkbox (D-264)\n- FilterChips replaced by ReUI Filters on Incidents, Requests, Ports and Assets (D-264)\n- Grid header no longer floats over the first rows (D-264)\n- Assets, People, connectors, library, SoA and print tables on ReUI (D-264)\n- House Grid can start from a remembered sort and page (D-264)\n- Unknown devices, ports, live widgets, rack ports and CSV previews on ReUI Table (D-264)\n- Licences, models, POS, print jobs, software and Wazuh tables on ReUI (D-264)\n- Audit PDF export table on ReUI Table parts (D-264)\n- Checklists, audits, backups, privacy, knowledge and updates tables on ReUI (D-264)\n- Roles matrix on the ReUI Table (D-264)\n- House Grid on ReUI Data Grid for CAPA, service desk and Services lists (D-264)\n- Start an Audit uses ReUI stepper #19, tiles in a frame (D-264)\n- SIM cards grid header stays visible on scroll (D-264)\n- Adopt ReUI grid, filters, upload and stepper (D-264)\n"
+    },
+    {
       "version": "1.4.1",
       "release_date": "2026-12-14",
       "size": 1149532160,
