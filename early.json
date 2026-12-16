@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.5",
+      "release_date": "2026-12-16",
+      "size": 1154201600,
+      "sha256": "728644ce1e35c40d9332fd9055a90f5722d46e23484cb3edf9e41ca8c0576809",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.5/israa-1.4.5.tar",
+      "notes": "- Restore pointer cursor on interactive controls (D-264)\n"
+    },
+    {
       "version": "1.4.4",
       "release_date": "2026-12-16",
       "size": 1154201600,
