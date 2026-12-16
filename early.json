@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.4",
+      "release_date": "2026-12-16",
+      "size": 1154201600,
+      "sha256": "e736857c86238202efe42bba3d5f5242ba8b8aab50053e5901c58e40684fa9fa",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.4/israa-1.4.4.tar",
+      "notes": "- Link_incident opens its own transaction (#296)\n- Email replies, resolution email, response target, is a Request (#296)\n- Email intake opens Incidents (#295)\n- Let combobox lists work inside modal dialogs\n- Count working-day SLA targets from the next opening (#290)\n- Resolution targets and SLA on Incidents (#290, D-258)\n- Resolve, reopen, automatic close, cancel Incidents (#287, D-258)\n- Waiting state with reason (#289, D-258)\n- Run notification opens the changed Asset with its changed fields\n- Holiday_name_required error code (#286)\n- Holidays on the Organisation page (#286, D-258)\n- Business-time clock and holiday list API (#286, D-258)\n"
+    },
+    {
       "version": "1.4.3",
       "release_date": "2026-12-15",
       "size": 1150760960,
