@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.6",
+      "release_date": "2026-12-17",
+      "size": 1157079040,
+      "sha256": "5afe6ac641ec6afabe9f316c8d6e489d3a503792dce94656c148fed24c426772",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.6/israa-1.4.6.tar",
+      "notes": "- Live Service status from monitoring state (#311, D-261 (11))\n- Keep the delete dialog's Cancel disabled while the delete runs\n- Redundant tick on Uses links (#310, D-261 (8))\n- Default Download/Delete buttons on activity documents, Delete asks for confirmation\n- Pass the document title to its Download and Remove buttons\n- Admin-added Request types with free-text lines (#298, D-258)\n- Link articles to assets and asset classes (#297, D-258)\n- Dashboard SLO reads the service levels setting (#294, #293)\n- Respect module boundaries (#293, #294)\n- Service levels page (#293, D-258)\n- Service desk dashboard cards (#294, D-258)\n- Exact SLA warning budget, route Request alerts (#292, D-258)\n- SLA warning uses the exact budget; Request alerts reach the Incident owner (#292)\n- SLA breach notifications (#292, D-258)\n- SLA on Requests (#291, D-258)\n"
+    },
+    {
       "version": "1.4.5",
       "release_date": "2026-12-16",
       "size": 1154201600,
