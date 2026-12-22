@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.7",
+      "release_date": "2026-12-22",
+      "size": 1151969280,
+      "sha256": "945a46b85755cee121f84ee025bae664b64ee31933d12f46352e92da2bf02ef8",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.7/israa-1.4.7.tar",
+      "notes": "- SCF in English only (#346, D-282)\n- Charts on Coverage, Decree 20-05 no longer a Framework (#345, D-285)\n- Coverage page, every number opens its list (#345, D-283)\n- Checked radios and checkboxes show as checked (D-264)\n- Catalogue updates keep the Organisation's work (#344, D-282)\n- Clone any Control, replacing its original by default (#343, D-282)\n- Archive or delete own Controls, and a reason for not retained (#342, D-282)\n- A new control from a requirement asks how far it covers it (#341, D-128)\n- Map requirements asks how far the control covers each one (#341, D-128)\n- Own links on ISRAA controls, and complete sets (#341, D-282, D-283)\n- ISRAA's own logging controls, ready at install and locked (#339, #340, D-282)\n- Run the gate and CI in parallel, 5 min to 90 s, and shorten agent searches (D-284)\n- Coverage counts implemented Controls only, so the figure falls on existing sites (#338, D-283)\n- Test one Wazuh setting every day and store the result as Evidence (#336, D-281)\n- Name computers with an old Wazuh agent, show ISO 27001 tags and the fix on failed checks (D-280)\n- A Wazuh 5 agent without inventory never reads as no CVE (D-280)\n- Read Wazuh 5 computers from its indexer, 4.x unchanged (D-280)\n- No scroll bar inside the Asset page's side column (D-279)\n- Lay the Asset page out as Jira's issue view, cards open where clicked (D-279)\n- Export EvidenceExpired from the service, for the Checklist close (D-278)\n- Evidence of a passed item supports its Controls until the next run closes (D-278, D-065, M1-F13)\n- Dark text on the main button in dark mode, 1.8:1 to 10.2:1 (D-203, NFR-008)\n- Lay every Asset page out the same way, with a menu to its sections (D-277)\n- Darken the page behind drawers and dialogs in dark mode (D-203)\n- Make a Checklist from a Control, drafted in the template editor (M1-F13)\n- Lay the page out as Controls, one list with a drawer per Connector (D-264)\n- Keep the picked Assets in the bulk Verify dialog, test its rollback (#335, D-270)\n- Fold a live widget no source fills, as the other empty panels (#334, D-270)\n- Act on a bulk selection in name order, so a refusal names the same Asset (D-214)\n- Show where each record comes from on the Assets list (#332, D-270)\n- Register-first asset pages, audited Verify and completeness (#330, D-270)\n"
+    },
+    {
       "version": "1.4.6",
       "release_date": "2026-12-17",
       "size": 1157079040,
