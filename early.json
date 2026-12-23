@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.71",
+      "release_date": "2026-12-23",
+      "size": 1152194560,
+      "sha256": "28c7b3480d7606712cc2fb01c6edc4a4a4aac3be530ed9f681ffd51e415d72d0",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.71/israa-1.4.71.tar",
+      "notes": "- One verdict on Backups, Connectors and Updates; searchable Locations; clearer placeholders (M1-F11, D-286)\n- Incidents by what runs out first, Knowledge base with contents (M7, D-286)\n- One item per phone screen, My work by due time (M1-F12, D-286)\n- Findings, corrective actions and governance as worklists (M1-F6, D-286)\n- Frameworks, coverage, Controls and SoA lead with the next step (M1-F4, D-286)\n- Assets, records, software and licences open on what needs someone (M2, D-286)\n- The RoPA says what each activity lacks and what to do first (M1-F9, D-286)\n- Answer an Audit from the keyboard, with an outline and an unsaved question (M1-F5, D-286)\n- Evidence counts that filter, Audit log by day with ready-made filters (M1-F2, M1-F8, D-286)\n- Shared page kit: header, summary strip, timeline, empty states (M1-F8, D-286)\n- Inset workspace, command search, phone bar and a new Home (M1-F8, D-286)\n- A new language file is seen by cached test runs\n- Decide in groups: software by publisher, Assets by class, missed checks by checklist (M1-F8)\n- Decide waiting CAPAs one by one, look-alikes together (M1-F7, M1-F8)\n- Second pass after review: search, guards and failed reads on every page (M1-F8)\n- Whoever signs in after an ended session starts clean\n- Search finds records, unsaved work is guarded, failed reads are shown (M1-F8)\n- ISRAA's own RNSI personal data controls, ready at install and locked (#348, D-282)\n"
+    },
+    {
       "version": "1.4.7",
       "release_date": "2026-12-22",
       "size": 1151969280,
