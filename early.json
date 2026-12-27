@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.72",
+      "release_date": "2026-12-27",
+      "size": 1152911360,
+      "sha256": "73ac4340b3edd8b84cf9dbdd5d51b44f1d6769f00f3b8b81c8059fe1899c124b",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.72/israa-1.4.72.tar",
+      "notes": "- The first run opens on save; the editor names the Assets and an Asset's page lists its checks (D-287)\n- The starters ask each UPS and each Backup job (D-287)\n- The editor shows the Assets in use and the answers per run before saving (D-287)\n- Ask an item once per Asset of a class; a Control takes the worst item of its latest run (D-287)\n- Back button on Asset pages; dependencies grouped by link and drawn readable (D-207, D-230)\n- The Zabbix cable note lists only real gaps, with the right next step (D-189)\n- A failing automated test opens one CAPA; a machine's proof reads partly evidenced (#336, D-268, D-281)\n- Show the automated test on the Control page, partly evidenced at best (#336, D-268)\n"
+    },
+    {
       "version": "1.4.71",
       "release_date": "2026-12-23",
       "size": 1152194560,
