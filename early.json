@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.73",
+      "release_date": "2026-12-29",
+      "size": 1154068480,
+      "sha256": "c5a6c8af602e1d8dadf42de7d252ef039ea960ea9b1dfb2cd024a82a3e9cf5c9",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.73/israa-1.4.73.tar",
+      "notes": "- Ten Asset controls cover RNSI Domain 1, in ar, fr and en (T-08, D-294)\n- Ten Access controls cover RNSI Domain 3, in ar, fr and en (T-08, D-293)\n- Ten Operations controls cover RNSI Domain 7, in ar, fr and en (T-08, D-292)\n- ISRAA ships Job aids at install and update (#355, D-291)\n- Make a checklist carries the Control's Job aid (#354, D-291)\n- A Control opens its Job aids, linked and audited (#353, D-291)\n- Code blocks in articles, always left to right (#352, D-291)\n- A full pass attaches its result and closes the automated test's CAPA (#336, D-281)\n- One access CAPA lists everyone without a signed form; the old ones are merged into it (#350, D-289)\n"
+    },
+    {
       "version": "1.4.72",
       "release_date": "2026-12-27",
       "size": 1152911360,
