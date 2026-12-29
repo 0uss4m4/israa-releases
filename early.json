@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.74",
+      "release_date": "2026-12-29",
+      "size": 1154344960,
+      "sha256": "457cbc6bf585d99abfb35a04d250dd94baeb1fca816bc4b9515fbe3f8ccd245c",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.74/israa-1.4.74.tar",
+      "notes": "- One access and equipment request, the leaver request is the work exit (D-295)\n"
+    },
+    {
       "version": "1.4.73",
       "release_date": "2026-12-29",
       "size": 1154068480,
