@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.75",
+      "release_date": "2026-12-29",
+      "size": 1154631680,
+      "sha256": "ee52cf6a0135e419358a5ff02661eb7be6b77131215042290d349eaf5444f41b",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.75/israa-1.4.75.tar",
+      "notes": "- The code of the slow Zabbix fix, left out of 6609de5 (D-133)\n- A slow Zabbix is not unreachable, and a run waits 60 s per read (D-133)\n- Notify outages only, never what a run brought (D-299)\n- An Asset's urgent alerts come first, the rest are folded (D-298)\n- An alert opens an Incident, never a CAPA (T-18, D-297)\n- One tick-box sheet fills an access and equipment request (D-296)\n"
+    },
+    {
       "version": "1.4.74",
       "release_date": "2026-12-29",
       "size": 1154344960,
