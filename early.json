@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.76",
+      "release_date": "2026-12-29",
+      "size": 1154703360,
+      "sha256": "9d66e0945032c7bf9179387b4a91ba9d056fae68c48f6f5543abbf692228d03f",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.76/israa-1.4.76.tar",
+      "notes": "- A footer text on every printed document (D-301)\n- One letterhead with logo, text and colour, and one look for every printed document (D-300)\n"
+    },
+    {
       "version": "1.4.75",
       "release_date": "2026-12-29",
       "size": 1154631680,
