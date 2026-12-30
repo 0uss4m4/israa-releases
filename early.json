@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.79",
+      "release_date": "2026-12-30",
+      "size": 1156167680,
+      "sha256": "a6bbe8399245c08a559fe570683196a4293eca11f096a96707cbf7644f458543",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.79/israa-1.4.79.tar",
+      "notes": "- Open toner lines survive an edit or a printer merge, Models are never cleared by omission, give lines name the person (D-304, #363)\n- A toner fits printer Models and is given to a printer, on its page and on a Request (D-304, #363)\n- A low-stock badge and filter, and one alert when a Consumable reaches its minimum (D-304, #361)\n- A Request takes a Consumable line, Give lowers stock and does it (D-304, #362)\n- Give and return a Consumable, never more than the stock (D-304, #360)\n- Consumables page with stock and history (D-304, #359)\n- The request form opens each application's levels under it, as visible tiles (D-303)\n- A request hands over from stock, checks Active Directory and links its own evidence (D-303)\n- The email address of a mailbox request is optional (D-302)\n- A mailbox request carries the email address, and the form shows who the person is (D-302)\n- Wider result columns shorten the compliance PDF (D-300)\n- Printed documents have their own tab on Organisation (D-300)\n"
+    },
+    {
       "version": "1.4.77",
       "release_date": "2026-12-29",
       "size": 1154713600,
