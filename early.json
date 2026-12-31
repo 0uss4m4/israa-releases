@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.80",
+      "release_date": "2026-12-31",
+      "size": 1157468160,
+      "sha256": "e9370013209773a949d77d53bd469f4b746017170541b595d66659ff11f06570",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.80/israa-1.4.80.tar",
+      "notes": "- Governance documents register with paper approval and French templates (T-21, D-305, #364)\n- What an open Consumable line needs is not retired or disposed, one lock order, visible fields in the dialogs (D-304, #358)\n"
+    },
+    {
       "version": "1.4.79",
       "release_date": "2026-12-30",
       "size": 1156167680,
