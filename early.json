@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.81",
+      "release_date": "2026-12-31",
+      "size": 1157570560,
+      "sha256": "95c5931f01f1125e08232da09736eda8bd7141b5e8091775d6c4a4355f867e84",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.81/israa-1.4.81.tar",
+      "notes": "- Prepare the security policy and roles document in ISRAA and print them (T-21, D-307, #364)\n- Security policy and roles templates in Arabic and English (T-21, D-305, #364)\n- Nine Physical security controls cover RNSI Domain 11, in ar, fr and en (T-08, D-306)\n"
+    },
+    {
       "version": "1.4.80",
       "release_date": "2026-12-31",
       "size": 1157468160,
