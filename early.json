@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.82",
+      "release_date": "2027-01-01",
+      "size": 1157775360,
+      "sha256": "36fecf0952c9c31e4d42e89a709de4968bfd3ed0e45894cb75afbf057f1c00a1",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.82/israa-1.4.82.tar",
+      "notes": "- The personal data policy can be prepared, issued and printed in ar, fr and en (T-21, #385, D-325)\n- The backup policy can be prepared, issued and printed in ar, fr and en (T-21, #384, D-324)\n- The access policy can be prepared, issued and printed in ar, fr and en (T-21, #383, D-323)\n- ISRAA's sentences in a document are locked by the server, removed lines are audited (T-21, #381, D-307)\n- Fixed identifiers on ISRAA's document texts, served by the API, no more Word templates (T-21, #380, D-320)\n- A signed form covers a later access, a revocation needs its own, forms listed by date (D-310)\n- A large software group is approved or forbidden at once; its audit record is split to fit (D-259)\n- The RSSI opens Incidents and adds notes (D-309)\n- Nine Security incident controls cover RNSI Domain 14, in ar, fr and en (T-08, D-308)\n"
+    },
+    {
       "version": "1.4.81",
       "release_date": "2026-12-31",
       "size": 1157570560,
