@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.5.1",
+      "release_date": "2027-01-02",
+      "size": 1164400640,
+      "sha256": "f145378d9132e7fd413e54cede9429cba1f522c363eefab29691e8e262c0b40e",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.5.1/israa-1.5.1.tar",
+      "notes": "- Desk and room phones have an extension, matched by the CSV import (REQ-027, D-358)\n- A Control lists the open Risks it reduces (T-22, D-343, D-357, #442)\n- A Risk warns when a Control it counts on fails (T-22, D-343, D-357, #441)\n- The CSV import matches an Asset by its MAC address (REQ-027)\n- The Risk management rules are prepared and signed (T-22, D-343, D-356, #440)\n- A signed printout ends Waiting for management (T-22, D-343, D-355, #439)\n- The signed scan of a Risk printout is recorded (T-22, D-343, D-355, #438)\n- A Risk printout for the head to sign (T-22, D-343, D-345, #437)\n- A Risk is reviewed, closed and reopened (T-22, D-343, D-345, #436)\n- A Risk has an action, shown in My work (T-22, D-343, D-345, #435)\n- A Risk names the Assets and Services it covers (T-22, D-343, #434)\n- 12 common Risks are suggested, kept or dismissed (T-22, D-343, D-345, #433)\n"
+    },
+    {
       "version": "1.5.0",
       "release_date": "2027-01-02",
       "size": 1161676800,
