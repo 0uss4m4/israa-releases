@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.5.0",
+      "release_date": "2027-01-02",
+      "size": 1161676800,
+      "sha256": "7974533265d592ba9733fa6b88e3d9dbe51cbebbd03b12c4e73738dd5adf4c6c",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.5.0/israa-1.5.0.tar",
+      "notes": "- A Risk gets a treatment: accept, reduce, transfer or avoid (T-22, D-343, D-353, #432)\n- A Risk can be added, rated on two plain scales, given an owner and listed (T-22, D-343, #431)\n- A manufacturer Assets still name cannot be deleted (D-348)\n"
+    },
+    {
       "version": "1.4.84",
       "release_date": "2027-01-02",
       "size": 1160386560,
