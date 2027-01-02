@@ -3,6 +3,14 @@
   "channel": "early",
   "releases": [
     {
+      "version": "1.4.84",
+      "release_date": "2027-01-02",
+      "size": 1160386560,
+      "sha256": "5db8abbb77fbe59cd16134a5416eec54460d84c84a562819138bd04e84b9996b",
+      "url": "https://github.com/0uss4m4/israa-releases/releases/download/v1.4.84/israa-1.4.84.tar",
+      "notes": "- The Asset form names the other Asset that already has an identifier (D-349)\n- A Service that is down says which devices cannot be read (D-336, #311)\n- Models and Manufacturers are edited in place on one page, and two names merge into one (D-348)\n- Manufacturer and Model open the same list as the other fields (D-347)\n- Each Service shows its live status (D-261, D-336, #311)\n- Edit Asset has a section menu and one straight column of fields (D-347)\n- People and Connectors fill Models and Manufacturers, the NetBox list leaves, and Edit Asset shows where to write (D-347)\n- Retiring an Asset shows its open work (T-38, D-335, D-338, #423)\n"
+    },
+    {
       "version": "1.4.83",
       "release_date": "2027-01-02",
       "size": 1160949760,
